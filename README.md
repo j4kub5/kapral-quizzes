@@ -2,4 +2,14 @@
 
 Official quiz content for [Kapral Papkłiz](https://kapral-pk.onrender.com/).
 
-The initial library will be added through a pull request.
+The root `manifest.json` indexes Markdown packs in `packs/pl`, `packs/en` and `packs/es`. Kapral reads the public repository over HTTPS. Keep paths stable to preserve pack favorites and question text stable to preserve answer history.
+
+Validate before submitting a pull request:
+
+```sh
+python3 scripts/validate.py
+```
+
+Format: H1 pack title, H2 category, H3 question, two to twenty task-list answers with exactly one checked answer, optional explanation. See the [Kapral application repository](https://github.com/j4kub5/kapral) for implementation details. Correct answers are public. The Metakapral tutorial remains in the application repository.
+
+No new content license is granted by this migration; existing rights remain unchanged.
