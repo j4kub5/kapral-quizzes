@@ -4,29 +4,6 @@
   "author": "j4kub5",
   "packs": [
     {
-      "path": "packs/es/fundamentos-derecho-civil-ip.md",
-      "language": "es",
-      "tags": [
-        "law"
-      ]
-    },
-    {
-      "path": "packs/en/digital-law-and-technology-knowledge-review.md",
-      "language": "en",
-      "tags": [
-        "law",
-        "technology"
-      ]
-    },
-    {
-      "path": "packs/en/justice-and-civil-disobedience.md",
-      "language": "en",
-      "tags": [
-        "law",
-        "philosophy"
-      ]
-    },
-    {
       "path": "packs/pl/kosmos.md",
       "language": "pl",
       "tags": [
