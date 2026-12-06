@@ -13,3 +13,5 @@ python3 scripts/validate.py
 Format: H1 pack title, H2 category, H3 question, two to twenty task-list answers with exactly one checked answer, optional explanation. See the [Kapral application repository](https://github.com/j4kub5/kapral) for implementation details. Correct answers are public. The Metakapral tutorial remains in the application repository.
 
 No new content license is granted by this migration; existing rights remain unchanged.
+
+Teaching-specific quizzes are maintained separately in [dydaktyka](https://github.com/j4kub5/dydaktyka), with its own root Kapral manifest.
