@@ -396,7 +396,7 @@
 - [ ] Krople ciekłego metanu
 > Wyjaśnienie: Chmury Wenus składają się głównie z aerozolu kwasu siarkowego. Lód wodny, lód amoniakalny i ciekły metan są związane z innymi środowiskami planetarnymi, lecz nie dominują w górnych chmurach Wenus. [Źródło](https://science.nasa.gov/solar-system/10-things-planetary-atmospheres/).
 
-### Który księżyc Jowisza ma wyjątkowo silnie pokrytą kraterami starą powierzchnię?
+### Który z czterech księżyców galileuszowych ma powierzchnię najsilniej pokrytą kraterami uderzeniowymi?
 - [x] Kallisto
 - [ ] Io
 - [ ] Europa
@@ -417,12 +417,12 @@
 - [ ] Pozostaje idealnie niezmienna
 > Wyjaśnienie: Oddziaływania pływowe powodują spadek wysokości orbity Fobosa. Nie oddala się on jak ziemski Księżyc; opuszczenie Marsa wymagałoby zmiany energii, a orbita nie jest stała. [Źródło](https://solarsystem.nasa.gov/moons/in-depth.amp).
 
-### Który księżyc Urana wykazuje wyjątkowo zróżnicowaną geologię, z wielkimi uskokami i obszarami przebudowanej powierzchni?
+### Na którym księżycu Urana występują trzy wielkie, owalne lub wielokątne struktury geologiczne określane jako coronae?
 - [ ] Ariel
 - [ ] Oberon
 - [ ] Umbriel
 - [x] Miranda
-> Wyjaśnienie: Miranda wyróżnia się mozaiką terenów i ogromnymi uskokami, a jej powierzchnia nosi ślady intensywnej przebudowy. Ariel również jest geologicznie zróżnicowana, lecz to Miranda jest szczególnie znana z tej mozaiki; Oberon i Umbriel są w większym stopniu pokryte starymi kraterami. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/).
+> Wyjaśnienie: Miranda ma trzy rozległe struktury typu coronae (Arden, Elsinore i Inverness) oraz niezwykłą mozaikę terenów. Ariel, Oberon i Umbriel nie mają tej charakterystycznej trójki struktur. [Źródło](https://science.nasa.gov/uranus/moons/miranda/).
 
 ### Co według współczesnego modelu jest odległym rezerwuarem wielu komet długookresowych?
 - [ ] Pas Kuipera
@@ -911,12 +911,12 @@
 - [ ] Rama
 > Wyjaśnienie: Shrike to śmiercionośna istota związana z Grobowcami Czasu. Muad'Dib jest przydomkiem Paula Atrydy, Muł występuje w „Fundacji”, a Rama to obcy statek z powieści Clarke'a.
 
-### Co powoduje naprzemienne epoki stabilne i chaotyczne na Trisolaris w „Problemie trzech ciał” Liu Cixina?
-- [ ] Regularne zmiany aktywności magnetycznej pojedynczej gwiazdy
-- [x] Nieregularny ruch planety w polu grawitacyjnym trzech gwiazd
-- [ ] Cykliczna zmiana składu atmosfery wywołana przez mieszkańców
-- [ ] Przechodzenie układu planetarnego przez ramiona galaktyki
-> Wyjaśnienie: Niestabilna dynamika układu trzech gwiazd prowadzi do nieprzewidywalnych warunków na planecie. Nie jest to zwykły cykl aktywności pojedynczej gwiazdy, sterowanie atmosferą ani przejście przez ramiona galaktyki. [Źródło](https://subterraneanpress.com/the-three-body-problem/).
+### Jak Trisolarianie w powieści „Problem trzech ciał” Liu Cixina mogą przetrwać skrajnie niekorzystne warunki epok chaosu?
+- [ ] Opuszczają planetę po każdej zmianie orbity
+- [x] Przechodzą w stan odwodnienia i później mogą ponownie się nawodnić
+- [ ] Przenoszą całą cywilizację do wnętrza jednej z gwiazd
+- [ ] Stabilizują orbitę planety silnikami planetarnymi
+> Wyjaśnienie: Trisolarianie potrafią odwadniać organizmy i przetrwać niekorzystne warunki do czasu ponownego nawodnienia. Nie muszą za każdym razem opuszczać planety, nie chronią się wewnątrz gwiazdy ani nie stabilizują w ten sposób orbity. [Źródło](https://glli-us.org/2021/04/06/speculative-fiction-in-translation-the-three-body-trilogy/).
 
 ### Z której gwiazdy pochodzi sygnał radiowy w powieści „Kontakt” Carla Sagana?
 - [ ] Syriusz
@@ -1030,12 +1030,12 @@
 - [ ] Satelitą komunikacyjnym Gallifrey
 > Wyjaśnienie: TARDIS to pojazd umożliwiający podróże w czasie i przestrzeni. Skrót oznacza „Time And Relative Dimension In Space”. Pozostałe odpowiedzi opisują urządzenia o innych funkcjach.
 
-### Kim były maszyny zwane Cylonami stworzone pierwotnie przez ludzi Dwunastu Kolonii w serialu „Battlestar Galactica” z 2004 roku?
-- [ ] Przybyszami z innej galaktyki
-- [ ] Ludźmi zmodyfikowanymi genetycznie
-- [x] Robotami stworzonymi przez ludzi
-- [ ] Biologicznymi mieszkańcami Ziemi
-> Wyjaśnienie: Kolonialni Cyloni wywodzą się z maszyn zbudowanych przez ludzi, które następnie zbuntowały się przeciw twórcom. Serial przedstawia również odrębną, starszą historię Cylonów z Kobolu i Trzynastego Plemienia; nie należy utożsamiać wszystkich ich modeli wyłącznie z kolonialnymi robotami.
+### Jakie pochodzenie mieli pierwsi kolonialni Cyloni (z Dwunastu Kolonii) w serialu „Battlestar Galactica” z 2004 roku?
+- [ ] Byli biologicznym gatunkiem odkrytym na odległej planecie
+- [ ] Byli ludźmi zmodyfikowanymi genetycznie
+- [x] Byli robotami skonstruowanymi przez ludzi
+- [ ] Byli pozostałością po cywilizacji Prothean
+> Wyjaśnienie: Kolonialni Cyloni wywodzą się z maszyn zbudowanych przez ludzi, które następnie zbuntowały się przeciw twórcom. Nie byli biologicznym gatunkiem ani genetycznie zmodyfikowanymi ludźmi; Protheanie należą do innego uniwersum. Serial przedstawia też starszą, odrębną historię Cylonów z Kobolu i Trzynastego Plemienia. [Źródło](https://en.battlestarwiki.org/Cylon_History).
 
 ### Jakie zagrożenie dla Ziemi stanowi punkt wyjścia powieści „Projekt Hail Mary” Andy’ego Weira?
 - [x] Organizm zwany Astrophage odbiera Słońcu energię
@@ -1186,7 +1186,7 @@
 - [ ] $\frac{5}{2}$
 > Wyjaśnienie: Symbol $\gamma$ (gamma) oznacza czynnik Lorentza, $v$ — względną prędkość dwóch układów inercjalnych, a $c$ — prędkość światła w próżni. Podstawiając dane, otrzymujemy $\gamma=1/\sqrt{1-0{,}8^2}=1/\sqrt{0{,}36}=5/3$. Wartość $3/5$ jest odwrotnością prawidłowej, a $4/3$ i $5/2$ nie wynikają z poprawnego podstawienia. Czynnik Lorentza określa m.in. relatywistyczną dylatację czasu.
 
-### Dla nieruchomego zegara poza horyzontem nierotującej czarnej dziury $\Delta t_\infty=\frac{\Delta\tau}{\sqrt{1-r_s/r}}$. Przy której z podanych odległości zegar tyka najwolniej względem bardzo odległego obserwatora?
+### Dla nieruchomego zegara poza horyzontem nierotującej, nienaładowanej czarnej dziury $\Delta t_\infty=\frac{\Delta\tau}{\sqrt{1-r_s/r}}$. Przy której z podanych wartości współrzędnej radialnej zegar tyka najwolniej względem bardzo odległego obserwatora?
 - [ ] Przy $r=10r_s$
 - [ ] Przy $r=5r_s$
 - [ ] Przy $r=3r_s$
@@ -1383,18 +1383,18 @@
 > Wyjaśnienie: Argument EPR kwestionuje kompletność opisu kwantowego za pomocą korelacji i kryterium realności. Kwantowa grawitacja, strzałka czasu i relatywistyczna postać równań kwantowych są odrębnymi zagadnieniami. [Źródło](https://plato.stanford.edu/entries/qt-epr/).
 
 ### Na czym polega paradoks dziadka w hipotetycznych podróżach w czasie?
-- [ ] Podróżnik otrzymuje informację krążącą bez zewnętrznego źródła w pętli przyczynowej
+- [ ] Podróżnik może spotkać młodszą wersję siebie, nie wpływając na jej dalsze losy
 - [x] Zmiana przeszłości może uniemożliwić samo odbycie podróży, która ją spowodowała
 - [ ] Podróżnik starzeje się wolniej podczas lotu relatywistycznego bez powrotu w przeszłość
 - [ ] Dwaj obserwatorzy przypisują różną jednoczesność odległym zdarzeniom
-> Wyjaśnienie: Paradoks dziadka dotyczy sprzeczności między zmianą przeszłości a warunkami umożliwiającymi tę zmianę. Pętla informacji jest innym problemem podróży w czasie, wolniejsze starzenie odpowiada dylatacji czasu, a różna jednoczesność wynika ze szczególnej teorii względności. [Źródło](https://plato.stanford.edu/entries/time-travel-phys/).
+> Wyjaśnienie: Paradoks dziadka dotyczy sprzeczności między zmianą przeszłości a warunkami umożliwiającymi tę zmianę. Samo spotkanie młodszej wersji siebie nie tworzy takiej sprzeczności; wolniejsze starzenie odpowiada dylatacji czasu, a różna jednoczesność wynika ze szczególnej teorii względności. [Źródło](https://plato.stanford.edu/entries/time-travel-phys/).
 
 ### Podróżnik otrzymuje plan wehikułu od swojej przyszłej wersji, buduje go, a potem przekazuje ten sam plan sobie w przeszłości. Na czym polega paradoks bootstrap?
-- [ ] Plan zmienia przeszłość tak, że jego przekazanie nigdy nie dochodzi do skutku
-- [ ] Podróżnik otrzymuje plan wyłącznie dzięki dylatacji czasu w czasie lotu
+- [ ] Plan staje się fizycznie niemożliwy do skopiowania
+- [ ] Plan pochodzi od niezależnego wynalazcy z przyszłości i ma określonego autora
 - [x] Plan krąży w pętli przyczynowej bez niezależnie wskazanego autora
-- [ ] Plan musi powstać dwukrotnie niezależnie od siebie w dwóch różnych galaktykach
-> Wyjaśnienie: Informacja ma przyczynę w poprzednim ogniwie pętli, lecz brak zewnętrznego początku. Druga opcja opisuje niespójność typu paradoksu dziadka, dylatacja czasu nie zapewnia przekazu do własnej przeszłości, a niezależne powstanie planu nie jest warunkiem tej pętli. [Źródło](https://plato.stanford.edu/entries/causation-backwards/).
+- [ ] Plan musi powstać dwukrotnie niezależnie od siebie
+> Wyjaśnienie: Informacja ma przyczynę w poprzednim ogniwie pętli, lecz brak zewnętrznego początku. Kopiowanie planu nie jest wykluczone, w opisie nie ma niezależnego wynalazcy, a dwukrotne niezależne wynalezienie nie jest warunkiem tej pętli. [Źródło](https://plato.stanford.edu/entries/causation-backwards/).
 
 ### Na czym polega kwantowy efekt Zenona w odpowiednio przygotowanym układzie?
 - [ ] Częste pomiary zawsze zwiększają szybkość przejścia ze stanu początkowego
