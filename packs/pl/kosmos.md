@@ -30,12 +30,12 @@
 - [ ] Ganimedes
 > Wyjaśnienie: Io ma setki aktywnych wulkanów, zasilanych ciepłem powstającym wskutek oddziaływań pływowych. Europa jest przede wszystkim światem lodowym, a Kallisto i Ganimedes nie wykazują porównywalnej aktywności wulkanicznej.
 
-### Której planety największy księżyc porusza się po orbicie wstecznej?
+### Której planety największy księżyc porusza się po orbicie wstecznej względem obrotu planety?
 - [ ] Saturna
 - [ ] Jowisza
 - [x] Neptuna
 - [ ] Urana
-> Wyjaśnienie: Tryton, największy księżyc Neptuna, krąży przeciwnie do kierunku obrotu planety. Prawdopodobnie został przechwycony z Pasa Kuipera. Największe księżyce Saturna, Jowisza i Urana poruszają się po orbitach prostych.
+> Wyjaśnienie: Tryton obiega Neptuna przeciwnie do kierunku obrotu planety. Prawdopodobnie został przechwycony z populacji obiektów transneptunowych. Tytan, Ganimedes i Tytania obiegają swoje planety zgodnie z kierunkiem ich obrotu. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/).
 
 ### Z którego księżyca Saturna wydobywają się gejzery pary wodnej i lodu?
 - [ ] Mimas
@@ -56,7 +56,7 @@
 - [ ] Magnetary
 - [x] Cefeidy
 - [ ] Brązowe karły
-> Wyjaśnienie: Okres pulsacji cefeidy wiąże się z jej jasnością absolutną, co pozwala wyznaczyć odległość. Zależność tę odkryła Henrietta Leavitt. Pulsary i magnetary są gwiazdami neutronowymi, a brązowe karły nie są klasycznymi świecami standardowymi tego typu.
+> Wyjaśnienie: Okres pulsacji klasycznej cefeidy pozwala oszacować jej jasność absolutną, a porównanie jej z jasnością pozorną — odległość. Zależność tę odkryła Henrietta Leavitt. Pulsary i magnetary nie są klasycznymi cefeidami, a brązowe karły nie wykazują tej zależności.
 
 ### Ile w przybliżeniu wynosi granica Chandrasekhara?
 - [ ] 0,08 masy Słońca
@@ -73,11 +73,11 @@
 > Wyjaśnienie: Planeta przechodząca przed tarczą gwiazdy częściowo zasłania jej światło. Nie powoduje to wzrostu jasności. Metoda tranzytowa nie wymaga wykrywania planetarnych błysków radiowych ani bezpośredniego pomiaru temperatury powierzchni planety.
 
 ### Czym fizycznie jest typowy pulsar?
+- [ ] Pulsującą gwiazdą typu RR Lyrae
 - [ ] Wirującym białym karłem
-- [ ] Pulsującym czerwonym olbrzymem
 - [x] Wirującą gwiazdą neutronową
-- [ ] Gwiazdą otoczoną czarną dziurą
-> Wyjaśnienie: Pulsar to najczęściej szybko obracająca się gwiazda neutronowa emitująca wiązki promieniowania. Białe karły i czerwone olbrzymy są innymi typami gwiazd, a obecność czarnej dziury nie definiuje pulsara.
+- [ ] Oscylującą gwiazdą ciągu głównego
+> Wyjaśnienie: Typowe pulsary to wirujące gwiazdy neutronowe, których wiązki promieniowania okresowo przecinają linię widzenia. RR Lyrae pulsują fizycznie, białe karły mogą wyjątkowo zachowywać się podobnie do pulsarów, ale nie są ich typową klasą; oscylacje gwiazd ciągu głównego nie wyjaśniają typowych pulsarów.
 
 ### Jak nazywa się gwiazda neutronowa o wyjątkowo silnym polu magnetycznym?
 - [ ] Cefeida
@@ -87,11 +87,11 @@
 > Wyjaśnienie: Magnetary mają jedne z najsilniejszych znanych pól magnetycznych. Cefeidy są gwiazdami pulsującymi, białe karły to pozostałości gwiazd o mniejszych masach, a czerwone karły są małymi gwiazdami ciągu głównego.
 
 ### Dlaczego nocne niebo jest ciemne, skoro Wszechświat zawiera ogromną liczbę gwiazd?
-- [ ] Ponieważ większość światła pochłania atmosfera Ziemi
-- [ ] Ponieważ gwiazdy świecą tylko w świetle podczerwonym
-- [x] Ponieważ Wszechświat ma skończony wiek i rozszerza się
-- [ ] Ponieważ światło gwiazd zatrzymuje się po milionie lat
-> Wyjaśnienie: To zagadnienie nazywa się paradoksem Olbersa. W wiecznym, statycznym i nieskończonym Wszechświecie równomiernie wypełnionym gwiazdami całe niebo powinno być jasne. Skończony wiek Wszechświata ogranicza liczbę źródeł, których światło mogło do nas dotrzeć, a ekspansja przesuwa promieniowanie ku dłuższym falom. Pozostałe odpowiedzi nie wyjaśniają paradoksu.
+- [ ] Pył międzygwiazdowy trwale pochłania całą energię gwiazd
+- [ ] Światło większości gwiazd nie dociera z powodu atmosfery Ziemi
+- [x] Wszechświat ma skończony wiek i rozszerza się
+- [ ] Promieniowanie wszystkich gwiazd jest skierowane poza Drogę Mleczną
+> Wyjaśnienie: Skończony wiek ogranicza obszar, z którego światło zdążyło do nas dotrzeć, a ekspansja dodatkowo je osłabia. Pył absorbujący energię w wiecznym statycznym modelu sam zacząłby promieniować; atmosfera nie tłumaczy ciemności nieba obserwowanego z kosmosu, a gwiazdy promieniują w wielu kierunkach.
 
 ### Co określa granica Roche'a?
 - [ ] Maksymalną masę białego karła
@@ -107,33 +107,33 @@
 - [ ] Wybuch pojedynczej supernowej
 > Wyjaśnienie: Sygnał GW150914, zarejestrowany przez LIGO w 2015 roku, pochodził z połączenia dwóch czarnych dziur. Pierwszy sygnał z połączenia gwiazd neutronowych zarejestrowano w 2017 roku. Pozostałe zdarzenia nie były źródłem GW150914.
 
-### W pobliżu którego punktu Lagrange'a pracuje Kosmiczny Teleskop Jamesa Webba?
+### W pobliżu którego punktu Lagrange'a układu Słońce–Ziemia pracuje Kosmiczny Teleskop Jamesa Webba?
 - [ ] L1
 - [x] L2
 - [ ] L3
 - [ ] L4
-> Wyjaśnienie: Teleskop Webba porusza się po orbicie halo wokół punktu L2 układu Słońce–Ziemia, około 1,5 mln km od Ziemi. Punkty L1, L3 i L4 mają inne położenie i nie są obszarem jego orbity operacyjnej.
+> Wyjaśnienie: Webb porusza się po orbicie halo wokół L2 układu Słońce–Ziemia, około 1,5 mln km od Ziemi. L1 leży między Ziemią a Słońcem, L3 po przeciwnej stronie Słońca, a L4 około 60° przed Ziemią na jej orbicie.
 
 ### Która zewnętrzna warstwa atmosfery Słońca osiąga temperatury rzędu milionów kelwinów?
 - [ ] Fotosfera
 - [ ] Chromosfera
-- [ ] Warstwa plam słonecznych
+- [ ] Strefa konwekcyjna
 - [x] Korona
-> Wyjaśnienie: Korona słoneczna osiąga miliony kelwinów, choć fotosfera ma około 5800 K. Chromosfera jest na ogół chłodniejsza od korony, a plamy słoneczne są strukturami fotosfery, nie osobną zewnętrzną warstwą atmosfery.
+> Wyjaśnienie: Korona jest zewnętrzną częścią atmosfery Słońca o temperaturze rzędu milionów kelwinów. Fotosfera ma około 5800 K, chromosfera jest na ogół chłodniejsza od korony, a strefa konwekcyjna należy do wnętrza gwiazdy, nie jej atmosfery.
 
-### Po jakim czasie od Wielkiego Wybuchu uwolniło się światło obserwowane dziś jako mikrofalowe promieniowanie tła?
-- [ ] Około 380 lat
+### Po jakim czasie od Wielkiego Wybuchu fotony obserwowane dziś jako mikrofalowe promieniowanie tła przestały w większości rozpraszać się na swobodnych elektronach?
+- [ ] Około 3 minut
 - [x] Około 380 tysięcy lat
-- [ ] Około 380 milionów lat
-- [ ] Około 3,8 miliarda lat
-> Wyjaśnienie: Około 380 tysięcy lat po Wielkim Wybuchu Wszechświat stał się przezroczysty dla światła. Pozostałe daty są niezgodne z epoką, z której pochodzi obserwowane mikrofalowe promieniowanie tła.
+- [ ] Około 100 milionów lat
+- [ ] Około 1 miliarda lat
+> Wyjaśnienie: Około 380 tys. lat po Wielkim Wybuchu spadek liczby swobodnych elektronów umożliwił fotonom swobodne rozchodzenie się. Pierwsze minuty to epoka pierwotnej nukleosyntezy, a setki milionów lat i miliard lat odpowiadają znacznie późniejszym etapom ewolucji kosmicznej.
 
-### Jakie wydarzenie umożliwiło powstanie pierwszych neutralnych atomów wodoru i helu?
-- [ ] Kosmiczna inflacja
-- [ ] Pierwotna nukleosynteza
-- [x] Ochłodzenie Wszechświata i rekombinacja
-- [ ] Powstanie pierwszych gwiazd
-> Wyjaśnienie: W miarę ochładzania się Wszechświata elektrony mogły łączyć się z jądrami atomowymi. Neutralny hel powstał wcześniej, a znaczna część wodoru około 380 tysięcy lat po Wielkim Wybuchu. Podczas nukleosyntezy powstały głównie jądra lekkich pierwiastków. Inflacja nastąpiła znacznie wcześniej, a pierwsze gwiazdy powstały później.
+### Czym różniła się pierwotna nukleosynteza od późniejszej rekombinacji?
+- [ ] W pierwszej powstawały atomy, w drugiej ich jądra
+- [ ] W obu powstawały głównie ciężkie pierwiastki we wnętrzach gwiazd
+- [x] W pierwszej powstawały jądra lekkich pierwiastków, w drugiej neutralne atomy
+- [ ] W pierwszej powstawały galaktyki, w drugiej planety
+> Wyjaśnienie: Nukleosynteza w pierwszych minutach tworzyła lekkie jądra, a rekombinacja polegała na wiązaniu elektronów przez jądra w znacznie chłodniejszym Wszechświecie. Procesy nie zachodziły w odwrotnej kolejności ani nie dotyczyły powstawania ciężkich pierwiastków w gwiazdach czy formowania galaktyk i planet.
 
 ### Jaka jest obecnie średnia temperatura mikrofalowego promieniowania tła?
 - [ ] Około 0,3 K
@@ -164,11 +164,11 @@
 > Wyjaśnienie: Ciemna energia jest nazwą nieznanego czynnika odpowiedzialnego w standardowym modelu kosmologicznym za przyspieszanie ekspansji. Pozostałe zjawiska nie wyjaśniają obserwowanego przyspieszenia w skali kosmologicznej.
 
 ### Dlaczego światło odległych galaktyk jest kosmologicznie przesunięte ku czerwieni?
-- [ ] Ponieważ fale świetlne ulegają skróceniu
+- [ ] Ponieważ pył selektywnie pochłania fotony o dużej energii
 - [x] Ponieważ ekspansja przestrzeni rozciąga fale
-- [ ] Ponieważ fotony rozpadają się na cząstki materii
-- [ ] Ponieważ światło zwalnia w międzygalaktycznej próżni
-> Wyjaśnienie: W rozszerzającym się Wszechświecie długości fal światła podróżującego na kosmologicznych dystansach ulegają rozciągnięciu. Nie dochodzi do ich skracania, rozpadu fotonów ani zmiany lokalnej prędkości światła w próżni.
+- [ ] Ponieważ fotony stopniowo tracą energię w nieruchomej próżni
+- [ ] Ponieważ światło pochodzi wyłącznie od chłodniejszych gwiazd
+> Wyjaśnienie: Kosmologiczne przesunięcie linii widmowych wynika ze wzrostu skali przestrzeni między emisją a odbiorem. Pył może zaczerwieniać widmo przez selektywną absorpcję, ale nie przesuwa w ten sposób wszystkich linii. Model utraty energii w statycznej próżni nie jest standardowym wyjaśnieniem, a temperatura gwiazd nie przesuwa jednakowo ich linii widmowych.
 
 ### Jakie wydarzenie zakończyło kosmiczne „wieki ciemne”?
 - [ ] Powstanie pierwszych czarnych dziur
@@ -178,18 +178,18 @@
 > Wyjaśnienie: Wieki ciemne zakończyły się wraz z pojawieniem się pierwszych świecących gwiazd. Początek świecenia gwiazd nie wymagał wcześniejszego powstania planet ani Układu Słonecznego. Istnienie pierwszych czarnych dziur nie definiuje końca tej epoki.
 
 ### Który problem kosmologiczny pomaga wyjaśnić teoria inflacji?
-- [ ] Paradoks bliźniąt
-- [ ] Paradoks Fermiego
+- [ ] Problem pochodzenia mas neutrin
+- [ ] Problem asymetrii materii i antymaterii
 - [x] Problem płaskości Wszechświata
-- [ ] Paradoks kota Schrödingera
-> Wyjaśnienie: Inflacja kosmiczna może wyjaśniać, dlaczego geometria obserwowalnego Wszechświata jest tak bliska płaskiej. Paradoks bliźniąt dotyczy względności czasu, paradoks Fermiego — cywilizacji pozaziemskich, a kot Schrödingera — interpretacji mechaniki kwantowej.
+- [ ] Problem natury ciemnej energii
+> Wyjaśnienie: Inflacja może sprawić, że krzywizna przestrzenna staje się bardzo mała. Mechanizm mas neutrin, przewaga materii nad antymaterią oraz natura obecnej ciemnej energii nie są rozstrzygnięte przez samą standardową hipotezę inflacji.
 
-### Jak zmienia się promień Schwarzschilda wraz z masą nierotującej czarnej dziury?
+### Jak zmienia się promień Schwarzschilda wraz z masą nierotującej, nienaładowanej czarnej dziury?
 - [x] Rośnie proporcjonalnie do masy
 - [ ] Rośnie proporcjonalnie do kwadratu masy
-- [ ] Maleje proporcjonalnie do masy
+- [ ] Maleje odwrotnie proporcjonalnie do masy
 - [ ] Pozostaje niezależny od masy
-> Wyjaśnienie: Promień Schwarzschilda wynosi $r_s=\frac{2GM}{c^2}$, gdzie $r_s$ to promień horyzontu zdarzeń, $G$ — stała grawitacji, $M$ — masa czarnej dziury, a $c$ — prędkość światła w próżni. Promień jest wprost proporcjonalny do masy. Podwojenie masy podwaja promień, a nie zwiększa go czterokrotnie ani nie zmniejsza. Nie jest też stały dla wszystkich czarnych dziur.
+> Wyjaśnienie: Promień Schwarzschilda wynosi $r_s=2GM/c^2$. Dla stałych $G$ i $c$ jest liniowo zależny od masy $M$: podwojenie masy podwaja promień. Nie jest to zależność kwadratowa, odwrotna ani stała.
 
 ### Co jest źródłem energii wybuchu supernowej typu Ia?
 - [ ] Kolaps jądra czerwonego nadolbrzyma
@@ -234,11 +234,11 @@
 > Wyjaśnienie: Proces potrójnego alfa polega na połączeniu trzech jąder helu-4 w jądro węgla-12. Tlen może powstawać w kolejnym etapie poprzez wychwyt cząstki alfa przez węgiel, natomiast azot i żelazo nie są bezpośrednimi produktami tego procesu.
 
 ### Dlaczego brązowy karzeł nie staje się zwykłą gwiazdą ciągu głównego?
-- [ ] Nie zawiera żadnego wodoru
-- [ ] Ma za duże pole magnetyczne do fuzji
-- [x] Ma za małą masę do trwałej fuzji zwykłego wodoru
-- [ ] Jego materia składa się wyłącznie z metali
-> Wyjaśnienie: Za mała masa oznacza za niską temperaturę i ciśnienie w jądrze do trwałej fuzji wodoru w hel. Brązowe karły zawierają wodór i mogą spalać deuter; pole magnetyczne nie stanowi kryterium, a ich skład nie jest wyłącznie metaliczny. [Źródło](https://science.nasa.gov/universe/stars/types/).
+- [ ] Wyczerpał już wodór w swoim jądrze
+- [ ] Jest zbyt gorący, by zachodziła fuzja wodoru
+- [x] Ma za małą masę do trwałej fuzji wodoru w hel
+- [ ] Jego jądro jest podtrzymywane głównie przez fuzję helu
+> Wyjaśnienie: Brązowy karzeł nie osiąga warunków do trwałego spalania zwykłego wodoru; niektóre mogą spalać deuter. Nie jest wypaloną gwiazdą ciągu głównego, jego problemem nie jest nadmierna temperatura, a fuzja helu wymaga jeszcze wyższych temperatur. [Źródło](https://science.nasa.gov/universe/stars/types/).
 
 ### Czym jest mgławica planetarna?
 - [x] Otoczką gazu wyrzuconą przez starzejącą się gwiazdę
@@ -248,39 +248,39 @@
 > Wyjaśnienie: Mgławicę planetarną tworzą odrzucone warstwy gwiazdy, jonizowane przez gorący pozostały rdzeń. Dysk protoplanetarny dotyczy narodzin układu, a ani planeta gazowa, ani kolizja planet nie są źródłem tego rodzaju mgławicy. [Źródło](https://openstax.org/books/astronomy-2e/pages/22-4-further-evolution-of-stars).
 
 ### Skąd pochodzi światło gorącego dysku akrecyjnego wokół czarnej dziury?
-- [ ] Z fotonów wydostających się spod horyzontu zdarzeń
-- [ ] Z reakcji termojądrowych wewnątrz osobliwości
-- [ ] Z odbicia światła od stałej powierzchni czarnej dziury
-- [x] Z energii uwalnianej przez materię opadającą w polu grawitacyjnym
-> Wyjaśnienie: Materia poza horyzontem nagrzewa się podczas akrecji i promieniuje. Foton nie może uciec spod horyzontu, osobliwość nie jest obserwowalnym źródłem fuzji, a czarna dziura nie ma stałej powierzchni odbijającej światło. [Źródło](https://science.nasa.gov/universe/black-holes/).
+- [ ] Z promieniowania Hawkinga dominującego w dysku
+- [ ] Z syntezy termojądrowej wodoru w jądrze czarnej dziury
+- [ ] Z promieniowania odbitego od powierzchni czarnej dziury
+- [x] Z energii grawitacyjnej uwalnianej podczas akrecji
+> Wyjaśnienie: Materia krążąca i opadająca poza horyzontem traci energię orbitalną, nagrzewa się i promieniuje. Promieniowanie Hawkinga nie jest głównym źródłem emisji dysku, czarna dziura nie jest gwiazdą prowadzącą fuzję i nie ma materialnej powierzchni odbijającej światło. [Źródło](https://science.nasa.gov/universe/black-holes/).
 
 ### Która cecha jest typowa dla galaktyki eliptycznej w porównaniu z galaktyką spiralną?
-- [ ] Ma zawsze wyraźne ramiona spiralne
-- [x] Ma zwykle mniej chłodnego gazu i mniej nowych gwiazd
-- [ ] Nie zawiera żadnych starych gwiazd
-- [ ] Nie może posiadać centralnej czarnej dziury
-> Wyjaśnienie: Galaktyki eliptyczne zwykle mają stare populacje gwiazd i mało chłodnego gazu; ramiona wyróżniają spirale. Stare gwiazdy są w nich liczne, a centralne masywne czarne dziury mogą występować. [Źródło](https://science.nasa.gov/universe/galaxies/types/).
+- [ ] Ma dominujący cienki dysk z ramionami spiralnymi
+- [x] Ma przeciętnie mniej chłodnego gazu i niższe tempo formowania gwiazd
+- [ ] Ma przeciętnie więcej młodych gwiazd i chłodnego gazu
+- [ ] Ma typowo silniej uporządkowaną rotację cienkiego dysku
+> Wyjaśnienie: Galaktyki eliptyczne zwykle mają stare populacje gwiazd, mało chłodnego gazu i słabe gwiazdotworzenie. Ramiona i dominujący cienki dysk są cechami spiral, które zwykle zawierają więcej chłodnego gazu i młodych gwiazd. W eliptycznych ruch gwiazd jest często w większym stopniu nieuporządkowany. [Źródło](https://science.nasa.gov/universe/galaxies/types/).
 
 ### Jak metoda prędkości radialnych ujawnia obecność egzoplanety?
-- [ ] Przez zmianę temperatury detektora przy każdym obiegu
+- [ ] Przez okresowe osłabienie całkowitego blasku gwiazdy
 - [x] Przez okresowe przesunięcia linii widmowych gwiazdy
-- [ ] Przez bezpośrednie fotografowanie powierzchni planety
-- [ ] Przez pomiar wyłącznie stałej jasności gwiazdy
-> Wyjaśnienie: Grawitacja planety powoduje okresowy ruch gwiazdy względem obserwatora i efekt Dopplera. Temperatura detektora nie jest sygnałem orbitalnym, fotografia jest inną metodą, a stała jasność nie wykazuje tego ruchu. [Źródło](https://science.nasa.gov/exoplanets/how-we-find-and-characterize/).
+- [ ] Przez pomiar zmian położenia gwiazdy na tle innych gwiazd
+- [ ] Przez pomiar wzmocnienia światła gwiazdy tła
+> Wyjaśnienie: Metoda prędkości radialnych mierzy dopplerowskie przesunięcia widma wynikające z ruchu gwiazdy. Pozostałe odpowiedzi opisują odpowiednio tranzyt, astrometrię i mikrosoczewkowanie grawitacyjne. [Źródło](https://science.nasa.gov/exoplanets/how-we-find-and-characterize/).
 
 ### Czy planeta w strefie zamieszkiwalnej gwiazdy musi posiadać życie?
-- [ ] Tak, każda taka planeta ma biosferę
-- [ ] Tak, jeśli planeta posiada choć jeden księżyc
-- [ ] Nie, ponieważ w tej strefie woda zawsze zamarza
-- [x] Nie, strefa określa jedynie możliwość istnienia ciekłej wody w odpowiednich warunkach
-> Wyjaśnienie: Strefa zamieszkiwalna nie gwarantuje atmosfery, wody ani życia. Księżyc nie daje takiej gwarancji; w odpowiednich warunkach woda może pozostawać ciekła. [Źródło](https://science.nasa.gov/exoplanets/habitable-zone/).
+- [ ] Tak, jeśli planeta ma masę zbliżoną do masy Ziemi
+- [ ] Tak, jeśli planeta ma atmosferę zawierającą wodór
+- [ ] Nie, strefa wyznacza tylko możliwość istnienia lodu wodnego
+- [x] Nie, strefa wyznacza możliwość występowania ciekłej wody na powierzchni
+> Wyjaśnienie: Strefa zamieszkiwalna określa zakres odległości, w którym przy odpowiedniej atmosferze możliwa jest ciekła woda na powierzchni. Ani ziemska masa, ani obecność wodoru nie gwarantują życia. Nie jest to strefa zdefiniowana przez istnienie lodu. [Źródło](https://science.nasa.gov/exoplanets/habitable-zone/).
 
 ### Dlaczego w widmie gwiazdy o dużej gęstości atmosfery linie absorpcyjne mogą być szersze?
 - [x] Częstsze zderzenia cząstek powodują poszerzenie ciśnieniowe
-- [ ] Każdy foton ma wtedy identyczną długość fali
-- [ ] Próżnia wokół gwiazdy pochłania wszystkie fotony
-- [ ] Wysoka gęstość całkowicie znosi przejścia elektronowe
-> Wyjaśnienie: Zderzenia zaburzają stany energetyczne i poszerzają linie. Identyczne długości fal dałyby wąską linię; próżnia nie absorbuje w ten sposób, a przejścia elektronowe nadal zachodzą. [Źródło](https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion).
+- [ ] Większa gęstość zmniejsza liczbę zderzeń cząstek
+- [ ] Samo przesunięcie Dopplera całego widma poszerza każdą linię
+- [ ] Rozciąganie widma przez ekspansję jest zawsze silniejsze dla gęstszych gwiazd
+> Wyjaśnienie: Zderzenia zaburzają stany energetyczne i poszerzają linie. Większa gęstość zwiększa częstość zderzeń. Jednorodne przesunięcie Dopplera przesuwa położenie linii, a kosmologiczne przesunięcie nie zależy bezpośrednio od gęstości atmosfery gwiazdy. [Źródło](https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion).
 
 ## Układ Słoneczny
 
@@ -298,12 +298,12 @@
 - [ ] Uran
 > Wyjaśnienie: W atmosferze Saturna, wokół północnego bieguna, występuje trwała struktura o sześciokątnym kształcie. Została zaobserwowana przez sondy Voyager i Cassini. Pozostałe planety mają rozbudowane systemy atmosferyczne, lecz nie tę charakterystyczną strukturę.
 
-### Gdzie odkryto lód wodny mimo bliskości Słońca?
-- [ ] Na równiku Wenus
-- [x] W kraterach polarnych Merkurego
-- [ ] Na równiku Marsa
-- [ ] W atmosferze Jowisza
-> Wyjaśnienie: W stale zacienionych kraterach w pobliżu biegunów Merkurego może utrzymywać się lód wodny. To konkretne odkrycie nie dotyczy równika Wenus ani Marsa. W atmosferze Jowisza również występują związki zawierające wodę, ale nie jest to miejsce opisywanych polarnych złóż lodu.
+### Na której planecie sonda MESSENGER potwierdziła istnienie złóż lodu wodnego w stale zacienionych kraterach polarnych?
+- [ ] Na Wenus
+- [x] Na Merkurym
+- [ ] Na Marsie
+- [ ] Na Jowiszu
+> Wyjaśnienie: MESSENGER badał Merkurego i potwierdził obecność wody w jego polarnych zimnych pułapkach. Wenus i Mars były celami innych misji, a Jowisz nie ma skalistej powierzchni z kraterami polarnymi. [Źródło](https://science.nasa.gov/photojournal/water-ice-on-mercury/).
 
 ### Która planeta karłowata znajduje się w głównym pasie planetoid?
 - [ ] Pluton
@@ -362,18 +362,18 @@
 > Wyjaśnienie: Astronauci i stacja orbitalna nieustannie spadają wokół Ziemi, dlatego występuje stan zbliżony do nieważkości. Grawitacja nadal jest silna na wysokości ISS. Brak atmosfery ani hipotetyczne siły odpychające nie tłumaczą tego zjawiska.
 
 ### Jaki kolor często przybiera niebo w pobliżu zachodzącego Słońca na Marsie?
-- [ ] Zielony
+- [ ] Zielonkawy
 - [ ] Fioletowy
 - [x] Niebieskawy
-- [ ] Czerwony
-> Wyjaśnienie: W pobliżu Słońca marsjańskie zachody mogą mieć niebieskawy odcień ze względu na rozpraszanie światła przez drobny pył atmosferyczny. Na Ziemi zachody zwykle są czerwonawe, a zielony i fioletowy nie są typowymi kolorami marsjańskiej poświaty wokół Słońca.
+- [ ] Czerwonawy
+> Wyjaśnienie: W pobliżu tarczy zachodzącego Słońca marsjańskie niebo może być niebieskawe ze względu na właściwości rozpraszania światła przez pył. Z dala od tarczy niebo bywa czerwonawe; zielonkawy i fioletowy nie są typowymi kolorami opisywanej poświaty.
 
 ### Dlaczego średnia temperatura powierzchni Wenus przewyższa temperaturę Merkurego?
-- [ ] Wenus znajduje się bliżej Słońca niż Merkury
-- [ ] Wenus emituje więcej energii termojądrowej niż Merkury
+- [ ] Wenus ma znacznie niższe albedo niż Merkury
+- [ ] Wenus otrzymuje większy strumień promieniowania słonecznego
 - [x] Gęsta atmosfera Wenus wywołuje silny efekt cieplarniany
-- [ ] Merkury ma gęstszą atmosferę odbijającą ciepło
-> Wyjaśnienie: Dwutlenek węgla w atmosferze Wenus skutecznie zatrzymuje promieniowanie cieplne. Merkury jest bliżej Słońca, żadna planeta nie ma gwiazdowej fuzji, a Merkury posiada jedynie rzadką egzosferę. [Źródło](https://science.nasa.gov/solar-system/temperatures-across-our-solar-system/).
+- [ ] Wenus ma większy strumień ciepła z wnętrza niż strumień energii słonecznej
+> Wyjaśnienie: Gęsta atmosfera bogata w CO₂ utrudnia ucieczkę promieniowania cieplnego. Wenus odbija większą część światła słonecznego niż Merkury i otrzymuje mniej energii słonecznej na jednostkę powierzchni; ciepło z wnętrza nie jest dominującą przyczyną jej wysokiej temperatury. [Źródło](https://science.nasa.gov/solar-system/temperatures-across-our-solar-system/).
 
 ### Który gaz dominuje w atmosferze Marsa?
 - [ ] Azot
@@ -383,25 +383,25 @@
 > Wyjaśnienie: Mars ma rzadką atmosferę zdominowaną przez CO₂. Azot występuje w niewielkiej ilości, a wodór i tlen nie są jej głównymi składnikami. [Źródło](https://science.nasa.gov/mars/facts/).
 
 ### Dlaczego temperatury powierzchni Merkurego tak silnie różnią się między dniem a nocą?
-- [ ] Merkury obraca się raz na minutę
-- [ ] Merkury znajduje się stale w cieniu Wenus
+- [ ] Merkury ma bardzo ekscentryczną orbitę, a odległość od Słońca zmienia się w ciągu każdej doby
+- [ ] Bardzo gęsta atmosfera blokuje dopływ światła na stronę nocną
 - [x] Brakuje gęstej atmosfery rozprowadzającej ciepło
-- [ ] Jego powierzchnia jest pokryta globalnym oceanem
-> Wyjaśnienie: Rzadka egzosfera nie wyrównuje temperatur, a długi dzień i noc potęgują różnice. Obrót trwa wiele dni; Wenus nie zasłania stale Słońca, a Merkury nie ma oceanu. [Źródło](https://science.nasa.gov/mercury/facts/).
+- [ ] Wewnętrzne źródło ciepła działa tylko po stronie oświetlonej
+> Wyjaśnienie: Rzadka egzosfera nie transportuje efektywnie ciepła między stronami planety, a długi dzień i noc potęgują różnice. Ekscentryczność wpływa na ilość światła, ale nie jest głównym mechanizmem kontrastu dnia i nocy. Merkury nie ma gęstej atmosfery ani tak asymetrycznego źródła ciepła wewnętrznego. [Źródło](https://science.nasa.gov/mercury/facts/).
 
 ### Co tworzy górne widoczne warstwy chmur Wenus?
-- [ ] Kryształy metanu
+- [ ] Kryształy lodu wodnego
 - [x] Krople kwasu siarkowego
-- [ ] Krople ciekłego żelaza
-- [ ] Kryształy soli kuchennej
-> Wyjaśnienie: Chmury Wenus składają się głównie z aerozolu kwasu siarkowego. Metan nie tworzy tam tych chmur, żelazo nie kondensuje w tej postaci, a sól nie jest ich zasadniczym składnikiem. [Źródło](https://science.nasa.gov/solar-system/10-things-planetary-atmospheres/).
+- [ ] Kryształy lodu amoniakalnego
+- [ ] Krople ciekłego metanu
+> Wyjaśnienie: Chmury Wenus składają się głównie z aerozolu kwasu siarkowego. Lód wodny, lód amoniakalny i ciekły metan są związane z innymi środowiskami planetarnymi, lecz nie dominują w górnych chmurach Wenus. [Źródło](https://science.nasa.gov/solar-system/10-things-planetary-atmospheres/).
 
 ### Który księżyc Jowisza ma wyjątkowo silnie pokrytą kraterami starą powierzchnię?
 - [x] Kallisto
 - [ ] Io
 - [ ] Europa
-- [ ] Fobos
-> Wyjaśnienie: Kallisto zachowała liczne kratery. Io jest odnawiana przez wulkanizm, Europa ma młodszą powierzchnię lodową, a Fobos obiega Marsa. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/).
+- [ ] Ganimedes
+> Wyjaśnienie: Kallisto wyróżnia się wyjątkowo starą i silnie pokrytą kraterami powierzchnią. Io odnawia powierzchnię przez wulkanizm, Europa ma młodą skorupę lodową, a na Ganimedesie obok starych terenów występują rozległe obszary młodszej, bruzdowanej powierzchni. [Źródło](https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/).
 
 ### Który księżyc Saturna wyróżnia się kontrastem ciemnej i jasnej półkuli oraz grzbietem równikowym?
 - [x] Japet
@@ -418,18 +418,18 @@
 > Wyjaśnienie: Oddziaływania pływowe powodują spadek wysokości orbity Fobosa. Nie oddala się on jak ziemski Księżyc; opuszczenie Marsa wymagałoby zmiany energii, a orbita nie jest stała. [Źródło](https://solarsystem.nasa.gov/moons/in-depth.amp).
 
 ### Który księżyc Urana wykazuje wyjątkowo zróżnicowaną geologię, z wielkimi uskokami i obszarami przebudowanej powierzchni?
-- [ ] Tryton
-- [ ] Kallisto
-- [ ] Japet
+- [ ] Ariel
+- [ ] Oberon
+- [ ] Umbriel
 - [x] Miranda
-> Wyjaśnienie: Miranda ma ślady rozległych procesów geologicznych. Tryton krąży wokół Neptuna, Kallisto wokół Jowisza, a Japet wokół Saturna. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/).
+> Wyjaśnienie: Miranda wyróżnia się mozaiką terenów i ogromnymi uskokami, a jej powierzchnia nosi ślady intensywnej przebudowy. Ariel również jest geologicznie zróżnicowana, lecz to Miranda jest szczególnie znana z tej mozaiki; Oberon i Umbriel są w większym stopniu pokryte starymi kraterami. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-2/).
 
 ### Co według współczesnego modelu jest odległym rezerwuarem wielu komet długookresowych?
-- [ ] Pierścienie Saturna
+- [ ] Pas Kuipera
 - [x] Obłok Oorta
 - [ ] Pas główny planetoid
-- [ ] Atmosfera Jowisza
-> Wyjaśnienie: Obłok Oorta jest hipotetycznym odległym rezerwuarem lodowych ciał. Pierścienie i atmosfera należą do planet, a pas główny planetoid jest znacznie bliżej Słońca. [Źródło](https://science.nasa.gov/solar-system/oort-cloud/facts/).
+- [ ] Populacja trojańczyków Jowisza
+> Wyjaśnienie: Obłok Oorta jest postulowanym odległym rezerwuarem komet długookresowych. Pas Kuipera i dysk rozproszony wiążą się głównie z kometami o krótszych okresach, a pas główny i trojańczycy to odrębne populacje ciał na innych orbitach. [Źródło](https://science.nasa.gov/solar-system/oort-cloud/facts/).
 
 ### W którą stronę skierowany jest zwykle jonowy warkocz komety?
 - [ ] Zawsze za kometą wzdłuż jej orbity
@@ -439,25 +439,25 @@
 > Wyjaśnienie: Wiatr słoneczny oddziałuje z jonami i kształtuje warkocz skierowany od Słońca. Nie jest on zwykłym śladem orbitalnym, nie kieruje się ku Słońcu ani przypadkowej planecie. [Źródło](https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets).
 
 ### Dlaczego jądro komety może wytworzyć komę w pobliżu Słońca?
-- [ ] Grawitacja Słońca zamienia skały bezpośrednio w plazmę
+- [ ] Pył topi się i tworzy globalny ciekły ocean
 - [x] Lody sublimują i uwalniają gaz oraz pył
-- [ ] Jądro zaczyna prowadzić fuzję termojądrową
-- [ ] Kometa przechwytuje całą atmosferę najbliższej planety
-> Wyjaśnienie: Ogrzewanie powoduje sublimację lotnych substancji i unoszenie pyłu. Grawitacja sama nie zamienia skał w plazmę, jądro nie jest gwiazdą, a przechwytywanie atmosfery nie jest mechanizmem komy. [Źródło](https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets).
+- [ ] Wiatr słoneczny sam kondensuje w atmosferę komety
+- [ ] Jądro komety przechwytuje gaz z korony słonecznej
+> Wyjaśnienie: Ogrzewanie powoduje sublimację lotnych substancji i unoszenie pyłu, tworząc tymczasową otoczkę. Nie jest wymagany ciekły ocean. Wiatr słoneczny wpływa głównie na zjonizowaną materię, a gaz komy pochodzi przede wszystkim z samej komety. [Źródło](https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets).
 
 ### Z czego składa się wiatr słoneczny?
-- [x] Głównie z naładowanych cząstek plazmy
-- [ ] Wyłącznie z fal dźwiękowych
-- [ ] Z kropelek ciekłej wody
-- [ ] Z obojętnych ziaren lodu
-> Wyjaśnienie: Wiatr słoneczny to wypływ plazmy, przede wszystkim protonów i elektronów. Dźwięk nie jest strumieniem materii, a woda i lód nie stanowią jego typowego składu. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/).
+- [x] Głównie z protonów i elektronów
+- [ ] Głównie z fotonów podczerwonych
+- [ ] Głównie z neutralnych atomów helu
+- [ ] Głównie z ziaren pyłu krzemianowego
+> Wyjaśnienie: Wiatr słoneczny to wypływ plazmy z korony: przede wszystkim protonów i elektronów oraz mniejszej ilości innych jonów. Fotony tworzą promieniowanie elektromagnetyczne, neutralny hel i pył nie dominują w wietrze słonecznym. [Źródło](https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/).
 
 ### Co powoduje świecenie gazów atmosferycznych podczas zorzy polarnej?
-- [ ] Odbijanie światła Księżyca od lodowców
-- [ ] Spalanie tlenu przez meteoryty
-- [ ] Rozpraszanie światła Słońca przez chmury burzowe
+- [ ] Rozpraszanie promieniowania słonecznego na kryształkach lodu
+- [ ] Rozgrzewanie gazu przez tarcie wpadających w atmosferę meteoroidów
+- [ ] Emisja cieplna rozgrzanej powierzchni Ziemi
 - [x] Wzbudzanie atomów i cząsteczek przez naładowane cząstki
-> Wyjaśnienie: Cząstki przekazują energię gazom górnej atmosfery, które emitują światło. Odbicie od lodu i rozpraszanie na chmurach to inne zjawiska, a meteoryty nie wywołują typowej zorzy. [Źródło](https://science.nasa.gov/reference/the-heliopedia/).
+> Wyjaśnienie: Cząstki przekazują energię gazom górnej atmosfery, które emitują światło. Kryształki lodu odpowiadają m.in. za zjawiska halo, meteoroidy za ślady meteorów, a promieniowanie cieplne gruntu nie wytwarza zorzy. [Źródło](https://science.nasa.gov/reference/the-heliopedia/).
 
 ### Co oddziela heliopauza?
 - [ ] Koronę Słońca od jego fotosfery
@@ -468,45 +468,45 @@
 
 ### Na czym polega akrecja w młodym układzie planetarnym?
 - [x] Na stopniowym gromadzeniu materii w coraz większe ciała
-- [ ] Na rozpadzie wszystkich planet na pojedyncze atomy
-- [ ] Na zamianie światła gwiazdy w pole magnetyczne
-- [ ] Na wypychaniu całego pyłu poza zasięg grawitacji
-> Wyjaśnienie: Ziarna i większe obiekty łączą się przez zderzenia i przyciąganie. Rozpad jest procesem przeciwnym, a przemiana światła i wyrzucanie całego pyłu nie opisują akrecji. [Źródło](https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/).
+- [ ] Na rozdrabnianiu ciał w wyniku destrukcyjnych zderzeń
+- [ ] Na usuwaniu gazu z dysku przez promieniowanie gwiazdy
+- [ ] Na zmianie orbit planet wskutek oddziaływań z dyskiem
+> Wyjaśnienie: Akrecja oznacza wzrost przez gromadzenie materii. Rozdrabnianie jest procesem przeciwnym, usuwanie gazu to rozpraszanie dysku, a zmiana orbit to migracja orbitalna. [Źródło](https://science.nasa.gov/astrobiology/learning-resources/alp/how-did-our-solar-system-form/).
 
 ### Dlaczego w młodym Układzie Słonecznym poza linią śniegu dostępne było więcej stałego materiału do budowy planet?
-- [ ] W pobliżu Słońca nie występowały żadne pierwiastki ciężkie
-- [ ] Za linią śniegu grawitacja Słońca przestawała działać
-- [ ] Za linią śniegu w dysku nie istniały gazy
+- [ ] Tylko za linią śniegu istniały ziarna skał i metali
+- [ ] Wodór i hel kondensowały za nią w stałe ziarna
+- [ ] Materia po zewnętrznej stronie dysku nie podlegała ogrzewaniu przez Słońce
 - [x] W niższej temperaturze mogły kondensować także substancje lotne, np. woda
-> Wyjaśnienie: Poza linią śniegu oprócz skał i metali mogły istnieć lody. Wewnętrzny dysk zawierał ciężkie pierwiastki, grawitacja działa dalej, a gaz był obecny także na zewnątrz. [Źródło](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system).
+> Wyjaśnienie: Poza linią śniegu woda może występować w postaci lodu, zwiększając pulę stałego materiału. Skały i metale istniały również wewnątrz tej granicy; wodór i hel pozostawały zasadniczo gazowe, a zewnętrzny dysk nadal otrzymywał energię słoneczną. [Źródło](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system).
 
 ### Jakie zdarzenie leży u podstaw dominującej rodziny hipotez powstania ziemskiego Księżyca?
-- [ ] Powolne wydzielenie Księżyca z atmosfery Jowisza
+- [ ] Przechwycenie gotowego księżyca uformowanego niezależnie od Ziemi
 - [x] Wielkie zderzenie młodej Ziemi z innym ciałem
-- [ ] Kondensacja współczesnego wiatru słonecznego
-- [ ] Fragmentacja Słońca w jego obecnym wieku
-> Wyjaśnienie: Hipotezy wielkiego zderzenia zakładają powstanie Księżyca z materii wyrzuconej po kolizji. Nie wywodzi się on z atmosfery Jowisza, wiatru słonecznego ani niedawnego rozpadu Słońca. [Źródło](https://science.nasa.gov/moon/formation/).
+- [ ] Wydzielenie fragmentu Ziemi wyłącznie wskutek jej szybkiego obrotu
+- [ ] Niezależna kondensacja Ziemi i Księżyca bez wielkiego zderzenia
+> Wyjaśnienie: Dominująca rodzina modeli zakłada wielkie zderzenie i powstanie Księżyca z wyrzuconej materii. Przechwycenie, czysto rotacyjne oddzielenie i niezależna kondensacja to konkurencyjne historyczne hipotezy, które gorzej wyjaśniają obserwowane cechy układu Ziemia–Księżyc. [Źródło](https://science.nasa.gov/moon/formation/).
 
 ### Dlaczego zapadający się obłok tworzący Układ Słoneczny uformował wirujący dysk?
-- [ ] Grawitacja działała jedynie w jednej płaszczyźnie
-- [x] Zachowanie momentu pędu i rozpraszanie energii w zderzeniach sprzyjały spłaszczeniu
-- [ ] Ciśnienie promieniowania wyłączyło obrót całego obłoku
-- [ ] Wszystkie ziarna od początku krążyły po identycznych orbitach
-> Wyjaśnienie: Obłok zachowywał moment pędu, a zderzenia tłumiły ruchy poza płaszczyzną. Grawitacja jest trójwymiarowa, obrót nie zanikł, a orbity początkowo nie były identyczne. [Źródło](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system).
+- [ ] Utrata całego momentu pędu i swobodny spadek radialny
+- [x] Zachowanie momentu pędu i rozpraszanie energii w zderzeniach
+- [ ] Wyłącznie ciśnienie promieniowania młodej gwiazdy
+- [ ] Rozpad obłoku na niezależne, nierotujące kule gazu
+> Wyjaśnienie: Zachowanie momentu pędu zwiększało tempo rotacji podczas zapadania, a zderzenia tłumiły ruchy poza płaszczyzną. Całkowita utrata momentu pędu nie daje takiego dysku, samo promieniowanie nie wyjaśnia jego powstania, a nierotujące kule nie opisują obserwowanej struktury. [Źródło](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system).
 
 ### Dlaczego planety olbrzymy mogły zgromadzić znaczną ilość wodoru i helu przed rozproszeniem dysku?
-- [ ] Wodór i hel powstały dopiero we wnętrzach planet przez fuzję
-- [ ] Ich grawitacja odpychała wszystkie składniki cięższe od wodoru
-- [ ] Ich atmosfery zostały przechwycone wyłącznie z późniejszych komet
-- [x] Ich masywne zalążki przyciągały gaz z dysku protoplanetarnego
-> Wyjaśnienie: Masywne zalążki mogły grawitacyjnie akreować gaz przed rozproszeniem dysku. Planety nie prowadziły gwiazdowej fuzji, grawitacja nie odpycha ciężkich składników, a komety nie były głównym źródłem gazowych otoczek. [Źródło](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system).
+- [ ] Wodór i hel zostały wytworzone przez fuzję we wnętrzach planet
+- [ ] Atmosfery powstały głównie przez odgazowanie skał
+- [ ] Większość gazu dostarczyły zderzenia z kometami po zaniku dysku
+- [x] Masywne zalążki przyciągały gaz z dysku protoplanetarnego
+> Wyjaśnienie: W modelu akrecji jądra masywne zalążki przechwytywały wodór i hel jeszcze przed rozproszeniem gazowego dysku. Nie powstały one przez fuzję planetarną, odgazowanie skał ani późne dostawy komet w ilościach potrzebnych do wyjaśnienia gazowych otoczek. [Źródło](https://openstax.org/books/astronomy-2e/pages/14-3-formation-of-the-solar-system).
 
 ### Co powoduje pływowe zablokowanie obrotu księżyca na orbicie prawie kołowej?
 - [x] Rozpraszanie energii deformacji pływowych prowadzi do synchronizacji obrotu i obiegu
-- [ ] Całkowite ustanie ruchu obrotowego w przestrzeni
-- [ ] Zanik przyciągania grawitacyjnego między ciałami
-- [ ] Zmiana księżyca w nieruchomy punkt na niebie względem gwiazd
-> Wyjaśnienie: Moment sił pływowych i dyssypacja energii doprowadzają do synchronizacji. Księżyc nadal obraca się względem gwiazd, grawitacja działa, a jego położenie na tle gwiazd się zmienia. [Źródło](https://science.nasa.gov/moon/tidal-locking/).
+- [ ] Zachowanie energii rotacji przy całkowitym braku momentu sił
+- [ ] Przyspieszenie obrotu aż do dwukrotności częstości orbitalnej
+- [ ] Rezonans z polem magnetycznym Słońca
+> Wyjaśnienie: Moment sił pływowych i dyssypacja energii mogą doprowadzić do synchronicznej rotacji. Brak momentu sił nie zmienia rotacji, stosunek 2:1 nie jest synchronizacją, a pole magnetyczne Słońca nie jest typowym mechanizmem tego procesu. [Źródło](https://science.nasa.gov/moon/tidal-locking/).
 
 ## Astronautyka i odkrycia
 
@@ -529,7 +529,7 @@
 - [x] Bennu
 - [ ] Itokawa
 - [ ] Apophis
-> Wyjaśnienie: OSIRIS-REx dostarczyła próbki z Bennu. Ryugu badała Hayabusa2, Itokawę — Hayabusa, natomiast Apophis jest celem późniejszej misji OSIRIS-APEX.
+> Wyjaśnienie: OSIRIS-REx dostarczyła próbki z Bennu we wrześniu 2023 roku. Ryugu badała Hayabusa2, Itokawę pierwsza Hayabusa, a Apophis nie był źródłem próbek dostarczonych w tej misji.
 
 ### Którą planetoidę badała japońska sonda Hayabusa2?
 - [x] Ryugu
@@ -648,7 +648,7 @@
 - [x] Krzywe rotacji galaktyk spiralnych
 - [ ] Fluktuacje promieniowania słonecznego
 - [ ] Oscylacje magnetyczne pulsarów
-> Wyjaśnienie: Vera Rubin i Kent Ford wykazali, że prędkości orbitalne gwiazd w zewnętrznych obszarach galaktyk nie spadają tak, jak oczekiwano na podstawie rozkładu widzialnej materii. Pozostałe obserwacje dotyczą innych zagadnień astronomicznych.
+> Wyjaśnienie: Vera Rubin, Kent Ford i współpracownicy wykazali, że prędkości orbitalne wyznaczane z widm świecącej materii w zewnętrznych obszarach galaktyk nie maleją tak, jak przewiduje rozkład samej widzialnej materii. Pozostałe obserwacje nie są tym pomiarem krzywych rotacji.
 
 ### Co wykazała Cecilia Payne w rozprawie doktorskiej z 1925 roku?
 - [ ] Że większość gwiazd składa się z żelaza
@@ -737,16 +737,16 @@
 ### Które trzy księżyce Jowisza są głównymi celami badań misji JUICE?
 - [x] Ganimedes, Kallisto i Europa
 - [ ] Io, Amaltea i Himalia
-- [ ] Tytan, Rea i Japet
-- [ ] Miranda, Ariel i Oberon
-> Wyjaśnienie: JUICE bada trzy wielkie lodowe księżyce Jowisza. Io, Amaltea i Himalia nie są tą trójką; Tytan, Rea i Japet krążą wokół Saturna, a Miranda, Ariel i Oberon wokół Urana. [Źródło](https://science.nasa.gov/mission/juice/).
+- [ ] Io, Europa i Ganimedes
+- [ ] Io, Kallisto i Europa
+> Wyjaśnienie: JUICE koncentruje się na trzech dużych lodowych księżycach: Ganimedesie, Kallisto i Europie. Pozostałe zestawy obejmują Io, który nie należy do tej trójki; Amaltea i Himalia także nie są głównymi celami misji. [Źródło](https://science.nasa.gov/mission/juice/).
 
 ### Jaki jest podstawowy cel naukowy misji Europa Clipper?
-- [ ] Bezpośrednie pobranie próbek z wnętrza Europy
-- [ ] Terraformowanie powierzchni Europy
+- [ ] Bezpośrednie potwierdzenie życia przez laboratoryjną analizę próbek dostarczonych na Ziemię
+- [ ] Zbadanie przede wszystkim wulkanizmu Io
 - [x] Ocena, czy Europa ma warunki sprzyjające życiu
-- [ ] Poszukiwanie minerałów na powierzchni Marsa
-> Wyjaśnienie: Europa Clipper ma oceniać potencjalną zamieszkiwalność Europy podczas przelotów. Nie jest lądownikiem próbkowym ani projektem terraformowania i nie bada Marsa. [Źródło](https://science.nasa.gov/mission/europa-clipper/).
+- [ ] Sporządzenie mapy głębokiego wnętrza Jowisza jako głównego celu misji
+> Wyjaśnienie: Europa Clipper ma oceniać zamieszkiwalność Europy podczas przelotów. Nie jest misją powrotu próbek ani misją bezpośredniego wykrywania życia; badanie Io i wnętrza Jowisza nie są jej głównym celem. [Źródło](https://science.nasa.gov/mission/europa-clipper/).
 
 ### Do której planety wysłano sondy tworzące misję BepiColombo?
 - [ ] Wenus
@@ -755,26 +755,26 @@
 - [x] Merkurego
 > Wyjaśnienie: Europejsko-japońska misja BepiColombo obejmuje badania Merkurego przez dwa orbitery. Wenus służyła między innymi do asyst grawitacyjnych; Mars i Neptun nie są celami tej misji. [Źródło](https://science.nasa.gov/mission/bepicolombo/).
 
-### Którą planetoidę ma zbadać sonda OSIRIS-APEX po misji powrotu próbek z Bennu?
-- [ ] Ryugu
-- [x] Apophis
-- [ ] Eros
-- [ ] Westę
-> Wyjaśnienie: Rozszerzona misja OSIRIS-APEX ma badać Apophis po bliskim przelocie przy Ziemi w 2029 roku. Ryugu badała Hayabusa2, Erosa NEAR Shoemaker, a Westę Dawn. [Źródło](https://science.nasa.gov/mission/osiris-apex/).
+### Dlaczego sonda OSIRIS-APEX ma badać Apophis po jego bliskim przelocie obok Ziemi w 2029 roku?
+- [ ] Aby pobrać próbkę materii wyrzuconej przez aktywny wulkan planetoidy
+- [x] Aby sprawdzić, jak grawitacyjne oddziaływanie Ziemi zmieniło planetoidę
+- [ ] Aby zarejestrować planowane uderzenie Apophisa w Ziemię
+- [ ] Aby przetestować zderzenie sondy z Apophisem w celu zmiany jego orbity
+> Wyjaśnienie: Celem OSIRIS-APEX jest zbadanie zmian fizycznych Apophisa po bliskim przejściu obok Ziemi. Nie jest to misja próbkowania wulkanu, nie przewiduje się zderzenia Apophisa z Ziemią w 2029 roku, a planowany eksperyment nie polega na zderzeniu sondy w celu zmiany orbity. [Źródło](https://science.nasa.gov/mission/osiris-apex/).
 
 ### Co wytwarza ciąg żagla słonecznego?
-- [ ] Ciśnienie atmosfery między planetami
-- [ ] Spalanie wodoru w dyszach żagla
+- [ ] Przekazywanie pędu przede wszystkim przez jony wiatru słonecznego
+- [ ] Przyspieszanie jonów przez pole elektryczne w silniku
 - [x] Przekazywanie pędu przez padające i odbijane fotony
-- [ ] Zasysanie powietrza przez żagiel
-> Wyjaśnienie: Żagiel wykorzystuje ciśnienie promieniowania. Nie wymaga atmosfery, silnika spalającego wodór ani przepływu zasysanego powietrza. [Źródło](https://www.nasa.gov/smallspacecraft/what-is-acs3/).
+- [ ] Wyrzucanie ogrzanego gazu z powierzchni żagla
+> Wyjaśnienie: Zwykły żagiel słoneczny wykorzystuje ciśnienie promieniowania, przede wszystkim odbijanych fotonów. Wiatr słoneczny jest podstawą odmiennych koncepcji żagli elektrycznych lub magnetycznych, silnik jonowy przyspiesza materiał pędny, a wyrzucanie gazu nie jest zasadą działania żagla słonecznego. [Źródło](https://www.nasa.gov/smallspacecraft/what-is-acs3/).
 
 ### Jak system elektrolizy wody może dostarczać tlen załodze statku?
-- [ ] Zamienia azot w tlen bez reakcji jądrowych
+- [ ] Usuwa wodór z powietrza przez filtrację mechaniczną
 - [x] Rozkłada wodę za pomocą energii elektrycznej na wodór i tlen
-- [ ] Skrapla sam dwutlenek węgla do czystego tlenu
-- [ ] Filtruje próżnię, odzyskując z niej tlen
-> Wyjaśnienie: Elektroliza rozdziela wodę na wodór i tlen. Azot nie zmienia pierwiastka w reakcji chemicznej, skraplanie CO₂ nie rozdziela go na pierwiastki, a próżnia nie dostarcza tlenu. [Źródło](https://www.nasa.gov/directorates/stmd/niac/niac-studies/breathing-beyond-earth-a-reliable-oxygen-production-architecture-for-human-space-exploration/).
+- [ ] Łączy tlen z wodorem w ogniwie paliwowym
+- [ ] Oddziela rozpuszczony w wodzie tlen bez rozkładania cząsteczek wody
+> Wyjaśnienie: Elektroliza rozdziela cząsteczki wody na wodór i tlen. Filtracja powietrza nie prowadzi tej reakcji, ogniwo paliwowe zwykle przeprowadza reakcję odwrotną, a odgazowanie wody nie rozkłada jej cząsteczek. [Źródło](https://www.nasa.gov/directorates/stmd/niac/niac-studies/breathing-beyond-earth-a-reliable-oxygen-production-architecture-for-human-space-exploration/).
 
 ### Jaki surowiec wykorzystywał demonstrator MOXIE na Marsie do produkcji tlenu?
 - [x] Dwutlenek węgla z atmosfery Marsa
@@ -784,46 +784,46 @@
 > Wyjaśnienie: MOXIE wytwarzał tlen z atmosferycznego CO₂ metodą elektrolizy wysokotemperaturowej. Nie wydobywał metanu ani lodu i nie korzystał z przywiezionego azotu jako surowca. [Źródło](https://techport.nasa.gov/projects/33080).
 
 ### Dlaczego zapasy wody na statku mogą pełnić także funkcję osłony przed słonecznymi cząstkami energetycznymi?
-- [ ] Woda całkowicie odbija każdy rodzaj promieniowania
+- [ ] Woda działa jak lustro odbijające promieniowanie jonizujące
 - [x] Wodór zawarty w wodzie pomaga osłabiać strumień energetycznych cząstek
-- [ ] Woda odwraca kierunek pola magnetycznego Słońca
-- [ ] Woda działa wyłącznie jako izolator termiczny
-> Wyjaśnienie: Materia bogata w wodór może skutecznie osłabiać część promieniowania cząstkowego; odpowiednio rozmieszczone zapasy zwiększają osłonę. Nie eliminuje ona wszystkich rodzajów promieniowania, nie odwraca pola Słońca i jej funkcja nie ogranicza się do izolacji cieplnej. [Źródło](https://science.nasa.gov/science-research/heliophysics/how-nasa-will-protect-astronauts-from-space-radiation-at-the-moon/).
+- [ ] Woda wytwarza pole magnetyczne odchylające większość cząstek
+- [ ] Woda chroni głównie przez pochłanianie promieniowania podczerwonego
+> Wyjaśnienie: Materia bogata w wodór może skutecznie osłabiać część promieniowania cząstkowego. Osłona nie działa jak lustro ani aktywne pole magnetyczne, a pochłanianie podczerwieni nie jest mechanizmem ochrony przed słonecznymi cząstkami energetycznymi. [Źródło](https://science.nasa.gov/science-research/heliophysics/how-nasa-will-protect-astronauts-from-space-radiation-at-the-moon/).
 
 ### Co oznacza ISRU w koncepcjach długotrwałej eksploracji kosmosu?
-- [ ] Stały transport wszystkich surowców z Ziemi
-- [ ] Zastąpienie systemów podtrzymywania życia radiem
+- [ ] Odzyskiwanie wyłącznie zasobów przywiezionych z Ziemi w obiegu zamkniętym
+- [ ] Zwiększanie ładowności statków zaopatrzeniowych
 - [x] Wykorzystanie zasobów dostępnych na miejscu
-- [ ] Wyłącznie wynoszenie sond na niską orbitę
-> Wyjaśnienie: ISRU zakłada pozyskiwanie i przetwarzanie miejscowych zasobów. Pełne zaopatrzenie z Ziemi jest podejściem przeciwnym; radio nie podtrzymuje życia, a ISRU nie ogranicza się do niskiej orbity. [Źródło](https://www.nasa.gov/overview-in-situ-resource-utilization/).
+- [ ] Zdalne badanie zasobów bez ich wykorzystywania
+> Wyjaśnienie: ISRU zakłada pozyskiwanie i przetwarzanie miejscowych zasobów. Recykling wcześniej przywiezionych materiałów, ulepszenie transportu oraz samo rozpoznanie zasobów to odrębne działania, choć mogą wspierać ISRU. [Źródło](https://www.nasa.gov/overview-in-situ-resource-utilization/).
 
-### Dlaczego produkcja materiałów konstrukcyjnych z księżycowego regolitu jest interesująca dla przyszłych baz?
-- [x] Może zmniejszyć masę materiałów transportowanych z Ziemi
-- [ ] Natychmiast tworzy na Księżycu atmosferę jak ziemska
-- [ ] Znosi oddziaływanie grawitacyjne Księżyca
-- [ ] Zapewnia nieograniczoną energię bez zasilania
-> Wyjaśnienie: Wykorzystanie lokalnego gruntu ogranicza potrzebę transportu, choć wymaga technologii i energii. Nie tworzy automatycznie atmosfery, nie zmienia grawitacji ani nie dostarcza darmowej energii. [Źródło](https://www.nasa.gov/overview-in-situ-resource-utilization/).
+### Dlaczego trwale zacienione obszary przy biegunach Księżyca są interesujące dla przyszłych baz?
+- [x] Mogą przechowywać lód wodny przydatny do uzyskania wody, tlenu i materiałów pędnych
+- [ ] Są stale oświetlone, co pozwala nieprzerwanie zasilać panele słoneczne
+- [ ] Zawierają warstwę gęstej atmosfery chroniącej przed próżnią
+- [ ] Mają na tyle wysoką temperaturę, że woda utrzymuje się tam jako ciecz
+> Wyjaśnienie: Bardzo niska temperatura zacienionych obszarów może zachowywać lód wodny, potencjalny zasób dla przyszłej infrastruktury. Obszary te nie są oświetlone, nie mają gęstej atmosfery i nie utrzymują ciekłej wody w typowych warunkach powierzchni Księżyca. [Źródło](https://science.nasa.gov/mission/viper/science-and-exploration/).
 
 ### Dlaczego długa załogowa podróż na Marsa wymaga szczególnej ochrony radiacyjnej?
-- [ ] W przestrzeni międzyplanetarnej nie występują żadne cząstki
-- [ ] Promieniowanie kosmiczne pochodzi wyłącznie z powierzchni Marsa
-- [ ] Każda metalowa osłona eliminuje całkowicie całe promieniowanie
+- [ ] Największe zagrożenie stanowi promieniowanie widzialne słabnące wraz z odległością od Słońca
+- [ ] Promieniowanie galaktyczne zostaje całkowicie zatrzymane już przez typową osłonę termiczną
+- [ ] Dawka zależy jedynie od aktywności Słońca, a nie od czasu lotu
 - [x] Załoga długo przebywa poza główną ochroną ziemskiej atmosfery i magnetosfery
-> Wyjaśnienie: Promieniowanie galaktyczne i słoneczne jest zagrożeniem poza Ziemią. Przestrzeń zawiera cząstki, źródła nie ograniczają się do Marsa, a osłony nie zapewniają całkowitego wyeliminowania narażenia. [Źródło](https://www.nasa.gov/hrp/hazard-space-radiation/).
+> Wyjaśnienie: Poza ziemską atmosferą i magnetosferą załoga narażona jest na promieniowanie kosmiczne i cząstki słoneczne. Widzialne światło nie jest głównym zagrożeniem jonizującym, osłona termiczna nie eliminuje promieniowania galaktycznego, a czas ekspozycji ma znaczenie dla dawki. [Źródło](https://www.nasa.gov/hrp/hazard-space-radiation/).
 
 ### Jaka jest zasadnicza różnica między napędem jądrowym elektrycznym a jądrowym termicznym w projektach rakiet?
-- [ ] Pierwszy nie potrzebuje żadnej energii, drugi czerpie ją wyłącznie ze Słońca
+- [ ] Pierwszy bezpośrednio ogrzewa materiał pędny, drugi zasila silnik elektryczny
 - [x] Pierwszy wykorzystuje energię elektryczną do napędu, drugi bezpośrednio ogrzewa materiał pędny
-- [ ] Pierwszy działa tylko w atmosferze, drugi tylko pod wodą
-- [ ] Oba wymagają spalania paliwa w tlenie atmosferycznym
-> Wyjaśnienie: Napęd elektryczny zasilany reaktorem przekazuje energię układowi elektrycznemu, a termiczny ogrzewa materiał pędny reaktorem. Oba potrzebują energii, są projektowane do lotów kosmicznych i nie wymagają atmosferycznego tlenu. [Źródło](https://www.nasa.gov/solar-system/nuclear-propulsion-could-help-get-humans-to-mars-faster/).
+- [ ] Oba bezpośrednio ogrzewają gaz w reaktorze, różniąc się jedynie rodzajem gazu
+- [ ] Oba wykorzystują silniki elektryczne, różniąc się jedynie rodzajem reaktora
+> Wyjaśnienie: Napęd jądrowy elektryczny wytwarza prąd zasilający silnik elektryczny; napęd termiczny ogrzewa materiał pędny bezpośrednio w reaktorze. Odwrócenie tych funkcji jest błędne, a oba rozwiązania nie są odmianami tylko jednego z tych mechanizmów. [Źródło](https://www.nasa.gov/solar-system/nuclear-propulsion-could-help-get-humans-to-mars-faster/).
 
 ### Co wykazały obserwacje cefeidy w Andromedzie dokonane przez Edwina Hubble’a w latach 20. XX wieku?
-- [ ] Andromeda jest księżycem Układu Słonecznego
+- [ ] Andromeda jest mgławicą gazową wewnątrz Drogi Mlecznej
 - [x] Andromeda leży poza Drogą Mleczną
-- [ ] Andromeda jest pojedynczą gwiazdą w Drodze Mlecznej
-- [ ] Andromeda powstała w wyniku eksplozji Słońca
-> Wyjaśnienie: Oszacowana odległość była znacznie większa niż rozmiary Drogi Mlecznej. Andromeda nie jest księżycem, pojedynczą gwiazdą ani pozostałością po Słońcu. [Źródło](https://science.nasa.gov/missions/hubble/nasa-celebrates-edwin-hubbles-discovery-of-a-new-universe/).
+- [ ] Andromeda jest jedną z gromad kulistych Drogi Mlecznej
+- [ ] Andromeda jest częścią obłoku Magellana
+> Wyjaśnienie: Odległość oszacowana dzięki cefeidzie przekraczała rozmiary Drogi Mlecznej, wskazując na odrębną galaktykę. Mgławica wewnętrzna i gromada kulista nie spełniają tego warunku; Andromeda nie należy też do obłoków Magellana. [Źródło](https://science.nasa.gov/missions/hubble/nasa-celebrates-edwin-hubbles-discovery-of-a-new-universe/).
 
 ### Kto jako pierwszy zauważył sygnał radiowy prowadzący w 1967 roku do odkrycia pulsarów?
 - [ ] Henrietta Swan Leavitt
@@ -890,12 +890,12 @@
 - [x] Dylatacja czasu
 > Wyjaśnienie: Relatywistyczna dylatacja czasu powoduje, że żołnierze starzeją się znacznie wolniej niż ludzie pozostający na Ziemi. Pozostałe zjawiska nie stanowią podstawy centralnego konfliktu czasowego tej powieści.
 
-### Jaki gatunek rozwija zaawansowaną cywilizację w „Dzieciach czasu” Adriana Tchaikovsky'ego?
+### Do której grupy zwierząt należą Portia i inni główni pozaludzcy bohaterowie rozwijający cywilizację w „Dzieciach czasu” Adriana Tchaikovsky'ego?
 - [ ] Mrówki
 - [ ] Ośmiornice
 - [x] Pająki
 - [ ] Termity
-> Wyjaśnienie: W „Dzieciach czasu” inteligencja rozwija się u pająków wskutek niezamierzonych konsekwencji eksperymentu terraformacyjnego. Mrówki występują w historii, ale nie są główną rozwijającą się cywilizacją; ośmiornice odgrywają ważną rolę w kolejnej części cyklu, a termity nie są właściwą odpowiedzią.
+> Wyjaśnienie: Portia i inni bohaterowie należą do inteligentnych pająków, zwłaszcza skakunów. Mrówki również odgrywają istotną rolę w tym świecie, ale nie są grupą, do której należy Portia. Ośmiornice są ważne w kolejnej powieści cyklu, a termity nie są tą grupą.
 
 ### Czym jest Rama w powieści Arthura C. Clarke'a „Spotkanie z Ramą”?
 - [ ] Sztuczną czarną dziurą
@@ -911,12 +911,12 @@
 - [ ] Rama
 > Wyjaśnienie: Shrike to śmiercionośna istota związana z Grobowcami Czasu. Muad'Dib jest przydomkiem Paula Atrydy, Muł występuje w „Fundacji”, a Rama to obcy statek z powieści Clarke'a.
 
-### Ile gwiazd tworzy niestabilny układ planetarny opisany w „Problemie trzech ciał” Liu Cixina?
-- [ ] Dwie
-- [x] Trzy
-- [ ] Cztery
-- [ ] Pięć
-> Wyjaśnienie: Świat Trisolaris znajduje się w układzie trzech gwiazd, których oddziaływania prowadzą do skrajnie nieregularnych warunków na planecie. Liczby dwa, cztery i pięć nie odpowiadają układowi przedstawionemu w powieści.
+### Co powoduje naprzemienne epoki stabilne i chaotyczne na Trisolaris w „Problemie trzech ciał” Liu Cixina?
+- [ ] Regularne zmiany aktywności magnetycznej pojedynczej gwiazdy
+- [x] Nieregularny ruch planety w polu grawitacyjnym trzech gwiazd
+- [ ] Cykliczna zmiana składu atmosfery wywołana przez mieszkańców
+- [ ] Przechodzenie układu planetarnego przez ramiona galaktyki
+> Wyjaśnienie: Niestabilna dynamika układu trzech gwiazd prowadzi do nieprzewidywalnych warunków na planecie. Nie jest to zwykły cykl aktywności pojedynczej gwiazdy, sterowanie atmosferą ani przejście przez ramiona galaktyki. [Źródło](https://subterraneanpress.com/the-three-body-problem/).
 
 ### Z której gwiazdy pochodzi sygnał radiowy w powieści „Kontakt” Carla Sagana?
 - [ ] Syriusz
@@ -939,12 +939,12 @@
 - [ ] Multivac
 > Wyjaśnienie: Mike, czyli Mycroft Holmes, jest samoświadomym komputerem wspierającym walkę o niezależność Księżyca. HAL pochodzi z „2001: Odysei kosmicznej”, GERTY z filmu „Moon”, a Multivac z utworów Isaaca Asimova.
 
-### Jakiej planety dotyczy cykl opowiadań Raya Bradbury'ego „Kroniki marsjańskie”?
-- [ ] Wenus
-- [ ] Merkurego
-- [x] Marsa
-- [ ] Jowisza
-> Wyjaśnienie: „Kroniki marsjańskie” przedstawiają kolonizację Marsa przez ludzi oraz jej konsekwencje kulturowe i społeczne. Wenus, Merkury i Jowisz nie są głównym miejscem akcji tego cyklu.
+### Co w opowiadaniu „There Will Come Soft Rains”, włączonym do „Kronik marsjańskich” Raya Bradbury'ego, kontynuuje codzienne czynności pomimo zagłady mieszkańców?
+- [ ] Marsjański pojazd badawczy
+- [ ] Komputer międzygwiezdnego statku
+- [x] Zautomatyzowany dom
+- [ ] Robotyczna fabryka kolonistów
+> Wyjaśnienie: Opowiadanie przedstawia dom automatycznie wykonujący zaprogramowane czynności mimo nieobecności ludzi. Nie chodzi o pojazd badawczy, statek międzygwiezdny ani fabrykę kolonistów. [Źródło](https://conversationtreepress.com/pages/there-will-come-soft-rains-ray-bradbury).
 
 ### Jak nazywają się obcy przybysze w „Końcu dzieciństwa” Arthura C. Clarke'a?
 - [ ] Tralfamadorianie
@@ -961,11 +961,11 @@
 > Wyjaśnienie: Strefy to obszary, w których po niezrozumiałej wizycie pozaziemskich istot pozostały tajemnicze artefakty i niebezpieczne zjawiska. Pozostałe odpowiedzi nie opisują Strefy z powieści Strugackich.
 
 ### Gdzie żyje inteligentny gatunek cheela w powieści „Smocze jajo” Roberta L. Forwarda?
-- [ ] Na planecie gazowego olbrzyma
+- [ ] Na powierzchni skalistej planety krążącej wokół pulsara
 - [ ] W atmosferze białego karła
 - [x] Na powierzchni gwiazdy neutronowej
-- [ ] W sztucznej stacji międzygwiezdnej
-> Wyjaśnienie: Cheela żyją na powierzchni gwiazdy neutronowej i rozwijają się w ekstremalnie szybkim tempie w porównaniu z ludźmi. Pozostałe środowiska nie są miejscem ich cywilizacji. Powieść należy do klasyki hard science fiction.
+- [ ] W chmurach gazowego olbrzyma
+> Wyjaśnienie: Cheela żyją na powierzchni gwiazdy neutronowej, w warunkach ekstremalnej grawitacji. Skalista planeta, biały karzeł i chmury olbrzyma to inne środowiska; nie są miejscem ich cywilizacji w powieści.
 
 ### Jaką możliwość bada powieść „Ślepowidzenie” Petera Wattsa?
 - [ ] Że wszystkie obce cywilizacje muszą być humanoidalne
@@ -1030,33 +1030,33 @@
 - [ ] Satelitą komunikacyjnym Gallifrey
 > Wyjaśnienie: TARDIS to pojazd umożliwiający podróże w czasie i przestrzeni. Skrót oznacza „Time And Relative Dimension In Space”. Pozostałe odpowiedzi opisują urządzenia o innych funkcjach.
 
-### Kim pierwotnie byli Cyloni w serialu „Battlestar Galactica” z 2004 roku?
+### Kim były maszyny zwane Cylonami stworzone pierwotnie przez ludzi Dwunastu Kolonii w serialu „Battlestar Galactica” z 2004 roku?
 - [ ] Przybyszami z innej galaktyki
 - [ ] Ludźmi zmodyfikowanymi genetycznie
 - [x] Robotami stworzonymi przez ludzi
 - [ ] Biologicznymi mieszkańcami Ziemi
-> Wyjaśnienie: Cyloni rozpoczęli istnienie jako sztuczne istoty stworzone przez ludzi, a następnie zbuntowali się przeciwko twórcom. Nie byli pierwotnie obcymi przybyszami, genetycznie zmodyfikowanymi ludźmi ani naturalnym gatunkiem biologicznym.
+> Wyjaśnienie: Kolonialni Cyloni wywodzą się z maszyn zbudowanych przez ludzi, które następnie zbuntowały się przeciw twórcom. Serial przedstawia również odrębną, starszą historię Cylonów z Kobolu i Trzynastego Plemienia; nie należy utożsamiać wszystkich ich modeli wyłącznie z kolonialnymi robotami.
 
 ### Jakie zagrożenie dla Ziemi stanowi punkt wyjścia powieści „Projekt Hail Mary” Andy’ego Weira?
 - [x] Organizm zwany Astrophage odbiera Słońcu energię
-- [ ] Księżyc rozpada się na siedem części
-- [ ] Ocean na odległej planecie bada ludzkie wspomnienia
-- [ ] Ziemia zostaje przejęta przez roboty górnicze
-> Wyjaśnienie: Astrophage zagraża dopływowi energii ze Słońca. Rozpad Księżyca otwiera Seveneves, badanie wspomnień należy do Solaris, a roboty górnicze nie są głównym zagrożeniem tej powieści. [Źródło](https://lithub.com/andy-weir-on-the-problem-of-interstellar-travel/).
+- [ ] Pył międzygwiazdowy przesłania światło słoneczne
+- [ ] Ziemska orbita staje się silnie wydłużona
+- [ ] Słoneczny cykl magnetyczny wywołuje gwałtowny spadek jasności
+> Wyjaśnienie: Astrophage to fikcyjna forma życia wykorzystująca energię gwiazd i powodująca spadek jasności Słońca. Przyczyną zagrożenia w powieści nie jest pył, zmiana orbity Ziemi ani zwykły cykl magnetyczny Słońca. [Źródło](https://lithub.com/andy-weir-on-the-problem-of-interstellar-travel/).
 
 ### Jakie zdarzenie rozpoczyna powieść „Seveneves” Neala Stephensona?
-- [ ] Odkrycie żywego oceanu na egzoplanecie
-- [ ] Nagłe zgaśnięcie wszystkich gwiazd
+- [ ] Wykrycie planetoidy na kursie kolizyjnym z Ziemią
+- [ ] Utrata ziemskiej atmosfery wskutek superburzy słonecznej
 - [x] Rozpad ziemskiego Księżyca
-- [ ] Lądowanie na Marsie pierwszej setki kolonistów
-> Wyjaśnienie: Księżyc pęka, a przyszłe opadanie odłamków zagraża Ziemi. Żywy ocean kojarzy się z Solaris; gwiazdy nie gasną, a setka kolonistów to motyw Czerwonego Marsa. [Źródło](https://subterraneanpress.com/seveneves/).
+- [ ] Gwałtowna zmiana orbity Ziemi
+> Wyjaśnienie: Powieść rozpoczyna niewyjaśniona fragmentacja Księżyca, której odłamki zagrażają Ziemi. Kolizja z nadlatującą planetoidą, utrata atmosfery i zmiana orbity nie są wydarzeniem inicjującym. [Źródło](https://subterraneanpress.com/seveneves/).
 
 ### Jakiego procesu dotyczy kluczowy konflikt w marsjańskiej trylogii Kima Stanleya Robinsona, rozpoczętej „Czerwonym Marsem”?
-- [ ] Przeniesienia Ziemi na orbitę Jowisza
-- [ ] Budowy sieci skoków nadprzestrzennych wokół Saturna
-- [ ] Poszukiwania oceanicznej inteligencji na Solaris
+- [ ] Przymusowego przesiedlenia wszystkich kolonistów z Marsa na Wenus
+- [ ] Zastąpienia transportu kosmicznego teleportacją
+- [ ] Eksploatacji czarnych dziur do produkcji energii
 - [x] Terraformowania Marsa i ochrony jego pierwotnego środowiska
-> Wyjaśnienie: Spór o przekształcenie Marsa jest zasadniczy dla trylogii kolonizacyjnej. Przenoszenie Ziemi i sieć skoków nie są jej konfliktem, a Solaris należy do powieści Lema. [Źródło](https://www.penguinrandomhouse.com/books/156201/red-mars-by-kim-stanley-robinson/).
+> Wyjaśnienie: Spór o zachowanie naturalnego Marsa i jego przekształcenie dla potrzeb ludzi jest kluczowy dla trylogii. Przesiedlenie na Wenus, teleportacja i energetyka czarnych dziur nie są osią tego konfliktu. [Źródło](https://www.penguinrandomhouse.com/books/156201/red-mars-by-kim-stanley-robinson/).
 
 ### Jaki surowiec wydobywa bohater filmu „Moon” z 2009 roku?
 - [ ] Uran-235
@@ -1074,10 +1074,10 @@
 
 ### Co inicjuje katastrofę podczas pracy astronautów w filmie „Grawitacja” z 2013 roku?
 - [x] Chmura odłamków satelitów na orbicie
-- [ ] Nagła utrata grawitacji przez Ziemię
-- [ ] Erupcja wulkanu na Księżycu
-- [ ] Kolizja z międzygwiezdnym statkiem
-> Wyjaśnienie: Szybkie odłamki orbitalne niszczą sprzęt podczas misji. Ziemia nie traci grawitacji, Księżyc nie jest źródłem katastrofy, a obcy statek nie występuje w tej roli. [Źródło](https://catalog.afi.com/Catalog/MovieDetails/69732).
+- [ ] Utrata kontroli nad ciśnieniem w skafandrze
+- [ ] Awaria systemu naprowadzania wahadłowca
+- [ ] Rozbłysk słoneczny uszkadzający elektronikę
+> Wyjaśnienie: Katastrofę inicjuje fala odłamków orbitalnych, które niszczą sprzęt. Awaria skafandra, naprowadzania ani rozbłysk słoneczny nie wywołują pierwszego zderzenia przedstawionego w filmie. [Źródło](https://catalog.afi.com/Catalog/MovieDetails/69732).
 
 ### Jakie zadanie ma początkowo robot WALL-E pozostawiony na Ziemi?
 - [x] Zbierać i zagęszczać odpady
@@ -1087,18 +1087,18 @@
 > Wyjaśnienie: WALL-E jest robotem do uprzątania odpadów. Nie jest sondą SETI, pilotem statku ani urządzeniem do produkcji paliwa księżycowego. [Źródło](https://www.pixar.com/wall-e).
 
 ### Na jakim założeniu alternatywnej historii opiera się serial „For All Mankind”?
-- [ ] Program Apollo nigdy nie powstaje i żaden kraj nie ląduje na Księżycu
-- [ ] Pierwsze loty kosmiczne odbywają się na Marsa
+- [ ] USA i ZSRR od początku prowadzą wspólny program lądowań
+- [ ] USA lądują na Księżycu jako pierwsze, ale ZSRR wygrywa wyścig na Marsa
 - [x] Związek Radziecki wygrywa wyścig do pierwszego lądowania ludzi na Księżycu
-- [ ] Pierwszy Sputnik zostaje wysłany przez USA
-> Wyjaśnienie: Serial rozwija konsekwencje radzieckiego pierwszeństwa w lądowaniu na Księżycu. Program Apollo istnieje, Mars nie jest pierwszym celem załogowym, a Sputnik pozostaje radziecki. [Źródło](https://vsoesandboxone.usc.edu/news/2019/11/what-if-the-space-race-had-never-ended-a-qa-with-garrett-reisman/).
+- [ ] Program Apollo kończy się przed pierwszą próbą lądowania
+> Wyjaśnienie: Punktem rozbieżności alternatywnej historii jest radzieckie lądowanie przed Apollo 11 w 1969 roku. Pozostałe scenariusze nie odpowiadają zdarzeniu otwierającemu serial. [Źródło](https://tv.apple.com/us/episode/red-moon/umc.cmc.58f7yvuesckz5c6bnprcgkb8s?showId=umc.cmc.6wsi780sz5tdbqcf11k76mkp7).
 
 ### Jaki problem rozpoczyna fabułę filmu „Pasażerowie” z 2016 roku?
-- [ ] Rozpad Księżyca na wiele części
-- [ ] Odkrycie wirusa na stacji orbitalnej Marsa
-- [ ] Zatrzymanie czasu we wszystkich układach planetarnych
+- [ ] Awaria systemu hibernacji uniemożliwiająca wszystkim pasażerom zaśnięcie przed startem
+- [ ] Nieplanowane lądowanie statku na niezamieszkanej planecie
+- [ ] Utrata możliwości wybudzenia załogi po dotarciu do celu
 - [x] Przedwczesne wybudzenie pasażera z hibernacji podczas lotu międzygwiezdnego
-> Wyjaśnienie: Awaria kapsuły hibernacyjnej wybudza pasażera wiele lat przed dotarciem do celu. Rozpad Księżyca, wirus marsjański i zatrzymanie czasu nie są wydarzeniem inicjującym tę fabułę. [Źródło](https://www.sonypictures.com/movies/passengers).
+> Wyjaśnienie: Jim budzi się w trakcie podróży na długo przed jej planowanym końcem. Nie chodzi o awarię przed startem, lądowanie awaryjne ani brak wybudzenia po dotarciu do celu. [Źródło](https://www.sonypictures.com/movies/passengers).
 
 ### Gdzie ludzie odkrywają zakopany monolit w filmie „2001: Odyseja kosmiczna”?
 - [ ] Na Marsie
@@ -1108,11 +1108,11 @@
 > Wyjaśnienie: Zakopany obiekt zostaje odnaleziony na Księżycu, w rejonie krateru Tycho. Mars, Europa i Saturn nie są miejscem tego odkrycia w filmie. [Źródło](https://www.kubrick.fr/films/2001/synopsis/).
 
 ### Jak nazywa się obca technologia odgrywająca centralną rolę w pierwszych sezonach „The Expanse”?
-- [ ] Mikroskala
-- [ ] Melanż
+- [ ] Napęd Epsteina
+- [ ] Substancja zwana melanżem
 - [x] Protomolekuła
-- [ ] Czerwone skażenie
-> Wyjaśnienie: Protomolekuła jest pozaziemską technologią o niezwykłych właściwościach. Mikroskala nie jest jej nazwą, melanż pochodzi z Diuny, a czerwone skażenie nie jest określeniem tej technologii. [Źródło](https://sf-encyclopedia.com/entry/expanse_the).
+- [ ] Nanotechnologia zwana szarym szlamem
+> Wyjaśnienie: Protomolekuła jest obcą technologią o niezwykłych właściwościach. Napęd Epsteina to technologia napędowa opracowana przez ludzi w tym uniwersum; melanż należy do Diuny, a szary szlam to ogólna koncepcja niekontrolowanych nanomaszyn, nie nazwa tej technologii. [Źródło](https://sf-encyclopedia.com/entry/expanse_the).
 
 ### Który element fizycznej symulacji jest charakterystyczny dla „Kerbal Space Program”?
 - [ ] Ruch statków po z góry ustalonych trasach między gwiazdami
@@ -1136,11 +1136,11 @@
 > Wyjaśnienie: Planety i ekosystemy są generowane algorytmicznie; autorzy nie projektują ręcznie każdej mapy. Nie są rekonstrukcjami rzeczywistych egzoplanet i nie wymagają tworzenia każdej planety przez graczy. [Źródło](https://www.nomanssky.com/about/).
 
 ### Jakie niezwykłe zjawisko stanowi podstawę eksploracji w „Outer Wilds”?
-- [ ] Nieskończone oddalanie się gracza od jednego księżyca
-- [ ] Zamiana każdej gwiazdy w czarną dziurę po odwiedzeniu
+- [ ] Równoległe podróże po wielu wersjach galaktyki bez resetowania czasu
+- [ ] Proceduralne odtwarzanie całego układu po każdej śmierci bohatera
 - [x] Powtarzająca się pętla czasowa w układzie planetarnym
-- [ ] Przejmowanie sterowania wyłącznie przez inne osoby
-> Wyjaśnienie: Gra opiera się na cyklicznie resetującym się układzie. Nie chodzi o nieskończony lot, przemianę każdej gwiazdy ani przejęcie sterowania przez innych graczy. [Źródło](https://www.mobiusdigitalgames.com/outer-wilds.html).
+- [ ] Relatywistyczne starzenie się bohatera zależne wyłącznie od prędkości statku
+> Wyjaśnienie: Outer Wilds opiera się na pętli czasowej w ręcznie zaprojektowanym układzie, którego zdarzenia powtarzają się. Nie jest to losowe generowanie nowego układu, podróż po alternatywnych galaktykach ani symulator dylatacji czasu zależnej od prędkości. [Źródło](https://www.mobiusdigitalgames.com/outer-wilds.html).
 
 ### Jaką funkcję pełnią statki naukowe w „Stellaris”?
 - [ ] Przewożą wyłącznie zasoby pomiędzy koloniami
@@ -1165,12 +1165,12 @@
 
 ## Fizyka i paradoksy
 
-### Zgodnie z III prawem Keplera $T^2\propto a^3$ okres obiegu $T$ zależy od półosi wielkiej orbity $a$. Ile razy wydłuży się okres, gdy $a$ wzrośnie czterokrotnie?
+### Zgodnie z III prawem Keplera $T^2\propto a^3$ dla orbit wokół tego samego ciała centralnego, ile razy wzrośnie okres obiegu $T$, jeśli półoś wielka $a$ wzrośnie czterokrotnie?
 - [ ] 2 razy
 - [ ] 4 razy
 - [x] 8 razy
 - [ ] 16 razy
-> Wyjaśnienie: Symbol $T$ oznacza okres orbitalny, $a$ — półoś wielką orbity, a $\propto$ — proporcjonalność. Z prawa Keplera wynika $\frac{T_2}{T_1}=\left(\frac{a_2}{a_1}\right)^{3/2}=4^{3/2}=8$. Indeksy 1 i 2 oznaczają wartości przed zmianą i po zmianie. Pozostałe odpowiedzi nie spełniają tej zależności. Zakładamy ruch wokół tego samego ciała centralnego.
+> Wyjaśnienie: Z zależności $T\propto a^{3/2}$ wynika $T_2/T_1=4^{3/2}=8$. Dwukrotny, czterokrotny i szesnastokrotny wzrost nie spełniają podanego prawa przy tej samej masie centralnej.
 
 ### Dla orbity kołowej $v=\sqrt{\frac{GM}{r}}$. Jak zmieni się prędkość $v$, gdy promień orbity $r$ zmaleje czterokrotnie, a masa ciała centralnego $M$ pozostanie stała?
 - [ ] Zmaleje dwukrotnie
@@ -1186,12 +1186,12 @@
 - [ ] $\frac{5}{2}$
 > Wyjaśnienie: Symbol $\gamma$ (gamma) oznacza czynnik Lorentza, $v$ — względną prędkość dwóch układów inercjalnych, a $c$ — prędkość światła w próżni. Podstawiając dane, otrzymujemy $\gamma=1/\sqrt{1-0{,}8^2}=1/\sqrt{0{,}36}=5/3$. Wartość $3/5$ jest odwrotnością prawidłowej, a $4/3$ i $5/2$ nie wynikają z poprawnego podstawienia. Czynnik Lorentza określa m.in. relatywistyczną dylatację czasu.
 
-### Dylatację czasu przy nierotującej czarnej dziurze opisuje $\Delta t_\infty=\frac{\Delta\tau}{\sqrt{1-r_s/r}}$. Gdzie zegar tyka najwolniej względem odległego obserwatora?
+### Dla nieruchomego zegara poza horyzontem nierotującej czarnej dziury $\Delta t_\infty=\frac{\Delta\tau}{\sqrt{1-r_s/r}}$. Przy której z podanych odległości zegar tyka najwolniej względem bardzo odległego obserwatora?
 - [ ] Przy $r=10r_s$
 - [ ] Przy $r=5r_s$
 - [ ] Przy $r=3r_s$
 - [x] Przy $r=2r_s$
-> Wyjaśnienie: Symbol $\Delta\tau$ oznacza odstęp czasu własnego zegara znajdującego się w spoczynku w danym miejscu, $\Delta t_\infty$ — odpowiadający mu odstęp czasu mierzony względem odległego obserwatora, $r$ — współrzędną radialną, a $r_s$ — promień Schwarzschilda, czyli promień horyzontu zdarzeń. Symbol $\Delta$ oznacza różnicę lub odstęp, a indeks $\infty$ odnosi się do obserwatora bardzo daleko od czarnej dziury. Czynnik $\sqrt{1-r_s/r}$ maleje przy zbliżaniu się do horyzontu, dlatego zegar przy $2r_s$ tyka najwolniej. Pozostałe odległości są większe, więc dylatacja grawitacyjna jest słabsza.
+> Wyjaśnienie: $\Delta\tau$ jest czasem własnym nieruchomego zegara, $\Delta t_\infty$ czasem odniesienia daleko od czarnej dziury, a $r_s$ promieniem Schwarzschilda. Przy najmniejszym podanym $r$ czynnik $\sqrt{1-r_s/r}$ jest najmniejszy, więc przy danym $\Delta\tau$ odpowiada mu największe $\Delta t_\infty$. Pozostałe zegary tykają szybciej względem tego samego odniesienia.
 
 ### Z prawa Hubble'a $v=H_0d$ oblicz prędkość recesji $v$ dla odległości $d=100\,\mathrm{Mpc}$ i stałej $H_0=70\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$.
 - [ ] $700\,\mathrm{km/s}$
@@ -1200,12 +1200,12 @@
 - [ ] $700\,000\,\mathrm{km/s}$
 > Wyjaśnienie: We wzorze $v$ oznacza prędkość recesji, czyli tempo zwiększania się odległości galaktyki wskutek ekspansji Wszechświata, $H_0$ — obecną wartość parametru Hubble'a, a $d$ — odległość do galaktyki. Mpc oznacza megaparsek, jednostkę odległości równą milionowi parseków, km — kilometr, a s — sekundę. Obliczenie daje $v=70\cdot100=7000\,\mathrm{km/s}$. Pozostałe odpowiedzi różnią się od prawidłowej o czynnik 10 lub 100. Przyjęto podaną wartość $H_0$ i liniowe przybliżenie prawa Hubble'a.
 
-### Z równania $\rho_c=\frac{3H^2}{8\pi G}$ wynika, że podwojenie parametru Hubble'a $H$ zmienia gęstość krytyczną $\rho_c$ jak?
-- [ ] Zmniejsza ją dwukrotnie
-- [ ] Zwiększa ją dwukrotnie
-- [x] Zwiększa ją czterokrotnie
-- [ ] Zwiększa ją ośmiokrotnie
-> Wyjaśnienie: Symbol $\rho_c$ (rho z indeksem c) oznacza gęstość krytyczną Wszechświata, $H$ — parametr Hubble'a, $G$ — stałą grawitacji, a $\pi$ — stałą matematyczną pi, wynoszącą około 3,14159. Liczby 3 i 8 są stałymi współczynnikami we wzorze. Ponieważ $\rho_c\propto H^2$, otrzymujemy $(2H)^2=4H^2$, czyli czterokrotny wzrost. Pozostałe odpowiedzi zakładają nieprawidłową zależność od $H$. Gęstość krytyczna jest związana z warunkiem płaskiej geometrii przestrzennej w standardowym modelu kosmologicznym.
+### Gęstość krytyczna wynosi $\rho_c=3H^2/(8\pi G)$. Jak zmieni się $\rho_c$, jeżeli parametr Hubble'a $H$ zostanie podwojony?
+- [ ] Zmniejszy się dwukrotnie
+- [ ] Zwiększy się dwukrotnie
+- [x] Zwiększy się czterokrotnie
+- [ ] Zwiększy się ośmiokrotnie
+> Wyjaśnienie: Ponieważ $\rho_c\propto H^2$ przy stałym $G$, podwojenie $H$ daje $(2H)^2=4H^2$. Pozostałe odpowiedzi odpowiadają zależnościom innym niż kwadratowa.
 
 ### Gwiazda spełnia $L=4\pi R^2\sigma T^4$, gdzie $L$ to moc promieniowania, $R$ — promień, a $T$ — temperatura efektywna. Jak zmieni się $L$ przy podwojeniu $R$ i stałym $T$?
 - [ ] Wzrośnie dwukrotnie
@@ -1235,19 +1235,19 @@
 - [ ] $2000\,\mathrm{kN}$
 > Wyjaśnienie: We wzorze $F$ oznacza siłę ciągu silnika, $\dot m$ (m z kropką) — masowe natężenie przepływu wyrzucanego materiału, czyli liczbę kilogramów na sekundę, a $v_e$ — efektywną prędkość wylotową gazów. Jednostka kg/s oznacza kilogram na sekundę, m/s — metr na sekundę, N — niuton, a kN — kiloniuton, czyli 1000 niutonów. Obliczamy $F=100\cdot2000=200\,000\,\mathrm{N}=200\,\mathrm{kN}$. Pozostałe odpowiedzi nie odpowiadają iloczynowi podanych wartości. Przyjmujemy uproszczony model ciągu bez dodatkowej poprawki ciśnieniowej.
 
-### Jeden z bliźniaków pozostaje na Ziemi, a drugi odlatuje z prędkością bliską prędkości światła i wraca. Który będzie młodszy?
+### W standardowym paradoksie bliźniąt jeden pozostaje w przybliżeniu inercjalnym układzie Ziemi, a drugi odbywa relatywistyczną podróż w obie strony. Który po ponownym spotkaniu jest młodszy?
 - [ ] Bliźniak, który pozostał na Ziemi
 - [x] Bliźniak, który odbył podróż
 - [ ] Obaj będą dokładnie w tym samym wieku
 - [ ] Wynik zależy wyłącznie od kierunku lotu
-> Wyjaśnienie: W standardowym paradoksie bliźniąt podróżnik doświadcza krótszego czasu własnego i wraca młodszy. Podróże bliźniąt nie są symetryczne: jeden zawraca i zmienia układ inercjalny. Pozostający na Ziemi starzeje się bardziej, wieku nie wyrównuje wzajemna dylatacja czasu, a sam kierunek lotu nie rozstrzyga wyniku.
+> Wyjaśnienie: W standardowym modelu bez uwzględniania grawitacji podróżnik ma krótszy czas własny wzdłuż swojej drogi czasoprzestrzennej. Zmiana układu ruchu podczas zawracania łamie symetrię sytuacji, dlatego wiek nie jest równy, a sam kierunek lotu nie jest rozstrzygający.
 
-### Długa drabina przelatuje przez krótszą stodołę z prędkością bliską prędkości światła. W układzie stodoły mieści się w niej chwilowo, ale w układzie drabiny nie. Dlaczego?
-- [ ] Ponieważ drabina rzeczywiście zmienia swoją masę
-- [ ] Ponieważ ściany stodoły ulegają deformacji
-- [x] Ponieważ jednoczesność zdarzeń jest względna
-- [ ] Ponieważ światło porusza się z różną prędkością
-> Wyjaśnienie: W układzie stodoły poruszająca się drabina jest skrócona i może chwilowo zmieścić się między zamkniętymi drzwiami. W układzie drabiny zamknięcia drzwi nie są jednoczesne. Nie potrzeba zmiany masy, deformacji stodoły ani zmiennej prędkości światła w próżni. Jest to paradoks drabiny i stodoły.
+### Długa drabina przelatuje przez krótszą stodołę z prędkością wystarczającą, by wskutek relatywistycznego skrócenia mieściła się w niej w układzie stodoły. Dlaczego w układzie drabiny nie mieści się ona między równocześnie zamkniętymi drzwiami?
+- [ ] Ponieważ drabina w swoim układzie również ulega skróceniu
+- [ ] Ponieważ czas własny drzwi jest taki sam w obu układach
+- [x] Ponieważ jednoczesność zdarzeń zależy od układu odniesienia
+- [ ] Ponieważ skrócenie długości występuje także w kierunku poprzecznym do ruchu
+> Wyjaśnienie: W układzie stodoły zamknięcia drzwi mogą być jednoczesne, w układzie drabiny nie. Drabina ma w swoim układzie długość własną, czas własny nie ustanawia absolutnej jednoczesności odległych drzwi, a skrócenie dotyczy kierunku ruchu.
 
 ### Dwa statki połączone napiętą nicią przyspieszają identycznie w układzie Ziemi, zachowując stałą odległość w tym układzie. Co stanie się z nicią?
 - [ ] Skróci się bez wzrostu naprężenia
@@ -1256,12 +1256,12 @@
 - [x] Nić będzie się rozciągać i może pęknąć
 > Wyjaśnienie: To paradoks statków Bella. Choć odległość statków w pierwotnym układzie pozostaje stała, ich odległość mierzona w chwilowych układach współporuszających się rośnie. Nić ulega rozciąganiu i przy dostatecznie dużym naprężeniu pęka. Nie pozostaje swobodna ani nie skraca się bez naprężenia. Pozorna sprzeczność wynika z relatywistycznej względności jednoczesności.
 
-### Wyobraź sobie idealnie sztywny dysk rozpędzany do bardzo szybkiego obrotu. Dlaczego nie można zachować jego idealnej sztywności podczas rozpędzania?
-- [ ] Ponieważ znika grawitacja działająca na dysk
-- [x] Ponieważ skończona prędkość przekazywania oddziaływań uniemożliwia taki ruch
-- [ ] Ponieważ centrum dysku musi przekroczyć prędkość światła
-- [ ] Ponieważ masa spoczynkowa dysku musi spaść do zera
-> Wyjaśnienie: To problem związany z paradoksem Ehrenfesta. Szczególna teoria względności wyklucza idealnie sztywne ciała, ponieważ zmiany ich ruchu nie mogą rozchodzić się natychmiast. Ponadto elementy obwodu i promienia dysku podlegają odmiennym warunkom relatywistycznym. Centrum dysku nie musi osiągać prędkości światła, masa spoczynkowa nie znika, a problem nie wynika z zaniku grawitacji.
+### Dlaczego w szczególnej teorii względności nie da się rozpędzić dysku ze stanu spoczynku do obrotu, zachowując przez cały czas sztywność w sensie Borna (niezmienne lokalne odległości własne)?
+- [ ] Ponieważ w każdym ruchu obrotowym centrum dysku przekracza prędkość światła
+- [x] Przy takim rozpędzaniu warunki relatywistyczne na obwodzie i wzdłuż promienia nie pozwalają zachować wszystkich odległości własnych
+- [ ] Ponieważ przy ruchu obrotowym nie istnieją lokalne układy inercjalne
+- [ ] Ponieważ samo skrócenie Lorentza jest jednakowe wzdłuż promienia i obwodu
+> Wyjaśnienie: Paradoks Ehrenfesta uwidacznia różnicę między geometrią obwodu i promienia obracającego się dysku. Rozpędzenie do obrotu nie może zachować sztywności Borna; centrum nie musi poruszać się nadświetlnie, lokalne układy inercjalne istnieją, a warunki skrócenia radialnego i obwodowego nie są takie same.
 
 ### Dwaj obserwatorzy mijają się na Ziemi, poruszając się z różnymi prędkościami. Czy mogą różnie określać, co dzieje się „teraz” w odległej galaktyce?
 - [ ] Nie, ponieważ istnieje absolutna kosmiczna teraźniejszość
@@ -1277,12 +1277,12 @@
 - [ ] Tak, ale dopiero po nieskończonym czasie własnym
 > Wyjaśnienie: W klasycznym modelu czarnej dziury astronauta przekroczy horyzont w skończonym czasie własnym. Odległy obserwator otrzymuje coraz bardziej opóźnione i przesunięte ku czerwieni sygnały. Astronauta nie zatrzymuje się fizycznie, grawitacja nie znika, a jego własny czas do przekroczenia horyzontu nie jest nieskończony.
 
-### Dwa identyczne zegary pozostają nieruchome na różnych wysokościach w statycznym polu grawitacyjnym Ziemi. Który odmierza czas szybciej?
-- [ ] Zegar położony niżej
-- [x] Zegar położony wyżej
-- [ ] Oba odmierzają dokładnie tyle samo czasu
-- [ ] Wynik zależy wyłącznie od konstrukcji zegarów
-> Wyjaśnienie: Przy porównaniu nieruchomych zegarów w statycznym polu grawitacyjnym zegar położony wyżej, w wyższym potencjale grawitacyjnym, tyka szybciej. Zegar niżej tyka wolniej, więc wskazania nie pozostają identyczne. Przyjęto zegary idealne, dlatego ich konstrukcja nie rozstrzyga wyniku.
+### Na czym polega opóźnienie Shapiro przewidywane przez ogólną teorię względności?
+- [ ] Sygnał przyspiesza lokalnie powyżej prędkości światła w polu grawitacyjnym
+- [x] Sygnał przechodzący w pobliżu masywnego ciała dociera później niż w modelu bez jego wpływu grawitacyjnego
+- [ ] Sygnał traci całą energię przy przejściu przez dowolne pole grawitacyjne
+- [ ] Sygnał zawsze dociera wcześniej dzięki zakrzywieniu jego toru
+> Wyjaśnienie: Grawitacyjna geometria czasoprzestrzeni powoduje dodatkowy czas propagacji sygnału, mierzony np. radarowo w pobliżu Słońca. Lokalna prędkość światła pozostaje $c$; sygnał nie musi tracić całej energii ani docierać wcześniej. [Źródło](https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity).
 
 ### Czarna dziura pochłania materię zawierającą informacje o jej stanie kwantowym, a następnie całkowicie paruje. Na czym polega problem?
 - [ ] Na niemożliwości określenia masy czarnej dziury
@@ -1298,19 +1298,19 @@
 - [ ] Całkowite wyeliminowanie wymiaru czasowego
 > Wyjaśnienie: Model Gödla, będący rozwiązaniem równań Einsteina, zawiera zamknięte krzywe czasopodobne. Matematycznie umożliwiają one powrót do własnej przeszłości bez lokalnego przekraczania prędkości światła. Nie wymagają ujemnej masy spoczynkowej ani usunięcia czasu. Nie oznacza to, że rzeczywisty Wszechświat umożliwia takie podróże.
 
-### Dwa rozwiązania równań Einsteina różnią się przyporządkowaniem pól do punktów czasoprzestrzeni, ale zachowują wszystkie mierzalne relacje. Jak zwykle interpretuje się ich różnicę?
-- [ ] Jako dowód powstania dwóch odmiennych Wszechświatów
+### Dwa rozwiązania równań Einsteina są powiązane dyfeomorfizmem, który zmienia przyporządkowanie pól do punktów rozmaitości, zachowując wszystkie niezmienniki fizyczne. Jak standardowo interpretuje się ich różnicę?
+- [ ] Jako różne wartości wszystkich mierzalnych wielkości
 - [x] Jako różne opisy tej samej sytuacji fizycznej
-- [ ] Jako naruszenie zasady zachowania energii
-- [ ] Jako dowód, że równania Einsteina są sprzeczne
-> Wyjaśnienie: To zagadnienie wiąże się z argumentem dziury Einsteina. Rozwiązania powiązane odpowiednim dyfeomorfizmem uznaje się standardowo za fizycznie równoważne, choć mogą inaczej przypisywać pola punktom rozmaitości. Nie dowodzi to istnienia dwóch obserwowalnie różnych światów, naruszenia zachowania energii ani sprzeczności równań. Problem dotyczy determinizmu oraz ontologicznego statusu punktów czasoprzestrzeni.
+- [ ] Jako naruszenie lokalnej zasady zachowania energii-pędu
+- [ ] Jako dowód logicznej sprzeczności równań Einsteina
+> Wyjaśnienie: Argument dziury dotyczy równoważności modeli powiązanych odpowiednim dyfeomorfizmem. Przy standardowym utożsamieniu takich modeli ich niezmienniki fizyczne są te same. Nie zmienia to mierzalnych wielkości, nie narusza lokalnego zachowania energii-pędu ani nie dowodzi sprzeczności równań. [Źródło](https://plato.stanford.edu/entries/spacetime-holearg/).
 
-### Prędkość ucieczki z powierzchni ciała wynosi $v_e=\sqrt{2GM/R}$. Ile razy wzrośnie przy czterokrotnie większej masie i niezmienionym promieniu?
-- [ ] 4 razy
-- [x] 2 razy
-- [ ] 8 razy
-- [ ] 16 razy
-> Wyjaśnienie: Prędkość zależy od pierwiastka masy, więc $\sqrt{4}=2$. Cztery, osiem i szesnaście nie wynikają z tej zależności. [Źródło](https://openstax.org/books/university-physics-volume-1/pages/13-3-gravitational-potential-energy-and-total-energy).
+### Strumień energii od izotropowo promieniującej gwiazdy w odległości $d$ wynosi $F=L/(4\pi d^2)$, gdzie $L$ to jej stała moc. Jak zmieni się $F$, gdy odległość wzrośnie trzykrotnie?
+- [ ] Zmaleje trzykrotnie
+- [x] Zmaleje dziewięciokrotnie
+- [ ] Wzrośnie trzykrotnie
+- [ ] Wzrośnie dziewięciokrotnie
+> Wyjaśnienie: Energia rozkłada się na powierzchni kuli rosnącej jak $d^2$. Przy $3d$ strumień wynosi $F/9$. Zmiana liniowa pomija kwadrat odległości, a obie odpowiedzi o wzroście mają przeciwny kierunek zależności. [Źródło](https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light).
 
 ### Energia potencjalna w polu punktowej masy ma postać $U=-GMm/r$. Ile wynosi zmiana energii potencjalnej przy przesunięciu ciała z odległości $r$ do $2r$?
 - [ ] $-GMm/(2r)$
@@ -1321,31 +1321,31 @@
 
 ### Na czym polega lokalna zasada równoważności w ogólnej teorii względności?
 - [x] Swobodnie spadające laboratorium lokalnie zachowuje się jak inercjalne laboratorium bez grawitacji
-- [ ] Grawitacja i elektromagnetyzm są zawsze tym samym oddziaływaniem
-- [ ] W całym polu grawitacyjnym można usunąć wszystkie efekty pływowe
-- [ ] Każda masa spoczynkowa jest równa energii kinetycznej
-> Wyjaśnienie: Lokalnie swobodny spadek usuwa odczuwalne przyspieszenie grawitacyjne, ale efekty pływowe pozostają na rozciągłym obszarze. Elektromagnetyzm jest innym oddziaływaniem, a masa nie jest energią kinetyczną. [Źródło](https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity).
+- [ ] Jednorodne pole grawitacyjne jest lokalnie równoważne nieruchomemu laboratorium w pustej przestrzeni
+- [ ] Swobodny spadek usuwa wszystkie efekty pływowe w dowolnie dużym laboratorium
+- [ ] Przyspieszenie laboratorium można zawsze rozpoznać bez względu na obecność grawitacji
+> Wyjaśnienie: Lokalnie swobodny spadek odpowiada brakowi odczuwalnego przyspieszenia. Jednorodne pole odpowiada raczej przyspieszonemu laboratorium, efekty pływowe nie znikają na dowolnie dużym obszarze, a lokalny eksperyment nie musi odróżniać jednolitego pola od przyspieszenia. [Źródło](https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity).
 
 ### Dlaczego masywna galaktyka może tworzyć wiele obrazów odległego obiektu?
-- [ ] Galaktyka fizycznie powiela obiekt w swojej materii
-- [ ] Światło odbija się od sztywnej powierzchni próżni
+- [ ] Rozpraszanie światła na pyle wytwarza identyczne obrazy o tej samej geometrii
+- [ ] Efekt Dopplera dzieli widmo źródła na obrazy w różnych kierunkach
 - [x] Zakrzywienie czasoprzestrzeni umożliwia światłu dotarcie różnymi drogami
-- [ ] Każdy teleskop automatycznie tworzy dodatkowe galaktyki
-> Wyjaśnienie: Grawitacyjne soczewkowanie umożliwia powstawanie kilku obrazów tego samego źródła. Nie powiela obiektu, nie wymaga odbijającej powierzchni próżni ani artefaktu teleskopu. [Źródło](https://science.nasa.gov/mission/hubble/science/science-themes/).
+- [ ] Rotacja galaktyki okresowo powiela fizycznie odległe źródło
+> Wyjaśnienie: Soczewkowanie grawitacyjne umożliwia powstanie wielu obrazów jednego źródła. Rozpraszanie na pyle, przesunięcie Dopplera i obrót galaktyki nie powodują takiego wielokrotnego obrazowania w opisanym mechanizmie. [Źródło](https://science.nasa.gov/mission/hubble/science/science-themes/).
 
 ### Dlaczego w idealnej próżni nie usłyszymy eksplozji odległego statku bez pośrednictwa urządzeń radiowych?
 - [x] Fale dźwiękowe potrzebują ośrodka materialnego
-- [ ] Fale dźwiękowe mogą rozchodzić się jedynie w wodzie
-- [ ] Światło eksplozji pochłania wszystkie fale dźwiękowe
-- [ ] Próżnia zatrzymuje zarówno dźwięk, jak i fale radiowe
-> Wyjaśnienie: Dźwięk jest falą mechaniczną i wymaga materii. Rozchodzi się także w gazach i ciałach stałych; światło go nie pochłania, a fale radiowe mogą propagować w próżni. [Źródło](https://openstax.org/books/physics/pages/13-1-types-of-waves).
+- [ ] Fale dźwiękowe rozchodzą się w próżni, ale wyłącznie z prędkością światła
+- [ ] Próżnia przepuszcza tylko dźwięki o bardzo małej częstotliwości
+- [ ] Próżnia tłumi w ten sam sposób wszystkie fale mechaniczne i elektromagnetyczne
+> Wyjaśnienie: Dźwięk jest falą mechaniczną, wymagającą ośrodka. Żadna częstotliwość nie pozwala dźwiękowi propagować w idealnej próżni; fale elektromagnetyczne mogą się natomiast w niej rozchodzić. [Źródło](https://openstax.org/books/physics/pages/13-1-types-of-waves).
 
 ### Czym jest tunelowanie kwantowe?
 - [x] Przejściem cząstki przez barierę potencjału nawet przy energii niższej od jej wysokości
-- [ ] Przyspieszeniem cząstki ponad prędkość światła przez pole grawitacyjne
-- [ ] Przejściem cząstki przez barierę wyłącznie po dostarczeniu energii ponad jej wysokość
-- [ ] Zmianą masy spoczynkowej cząstki na skutek obserwacji
-> Wyjaśnienie: W mechanice kwantowej funkcja falowa może dawać niezerowe prawdopodobieństwo przejścia przez klasycznie niedostępną barierę. Nie oznacza ruchu nadświetlnego, nie wymaga pokonania bariery klasycznie ani zmiany masy podczas pomiaru. [Źródło](https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers).
+- [ ] Przejściem przez barierę wyłącznie po pochłonięciu energii przekraczającej jej wysokość
+- [ ] Odbiciem cząstki od bariery z prawdopodobieństwem równym zawsze jeden
+- [ ] Przejściem cząstki do stanu o wyższej energii wyłącznie pod wpływem zewnętrznego promieniowania
+> Wyjaśnienie: Tunelowanie daje niezerowe prawdopodobieństwo przejścia przez klasycznie niedostępną barierę. Pozostałe opcje opisują pokonanie bariery klasycznie, całkowite odbicie lub wzbudzenie radiacyjne, nie tunelowanie. [Źródło](https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers).
 
 ### W którym punkcie eliptycznej orbity planety wokół Słońca jej prędkość orbitalna jest największa?
 - [ ] W aphelium
@@ -1355,11 +1355,11 @@
 > Wyjaśnienie: W peryhelium planeta jest najbliżej Słońca i porusza się najszybciej, zgodnie z drugim prawem Keplera. W aphelium jest najwolniejsza, na pośredniej odległości ma pośrednią prędkość, a stała prędkość byłaby właściwa idealnej orbicie kołowej. [Źródło](https://openstax.org/books/astronomy-2e/pages/3-4-orbits-in-the-solar-system).
 
 ### Na czym polega paradoks Fermiego?
-- [x] Na napięciu między oczekiwaniem istnienia innych cywilizacji a brakiem potwierdzonego kontaktu lub obserwacji
-- [ ] Na niemożliwości wyznaczenia masy elektronu
-- [ ] Na sprzeczności między obrotem Ziemi a jej obiegiem
-- [ ] Na pytaniu, dlaczego Księżyc nie spada pionowo na Ziemię
-> Wyjaśnienie: Paradoks dotyczy braku wykrytych cywilizacji mimo argumentów sugerujących możliwość ich licznego występowania. Masa elektronu, ruch Ziemi i mechanika orbity Księżyca nie stanowią jego treści. [Źródło](https://www.khoury.northeastern.edu/home/rachlin/paleblueworlds/seti.html).
+- [x] Na napięciu między argumentami za licznym występowaniem cywilizacji a brakiem ich potwierdzonego wykrycia
+- [ ] Na niemożności określenia wieku Wszechświata z obserwacji galaktyk
+- [ ] Na sprzeczności między przewidywaną a zmierzoną ilością antymaterii w galaktykach
+- [ ] Na rozbieżności między oszacowaną masą galaktyk a ich widzialną materią
+> Wyjaśnienie: Paradoks Fermiego dotyczy braku potwierdzonych oznak innych cywilizacji mimo argumentów przemawiających za ich istnieniem. Wiek kosmosu, asymetria materii i antymaterii oraz problem ciemnej materii to inne zagadnienia. [Źródło](https://www.khoury.northeastern.edu/home/rachlin/paleblueworlds/seti.html).
 
 ### Jaką zasadę zdaje się podważać idealizowany demon Maxwella, sortując szybkie i wolne cząsteczki gazu bez wydatkowania pracy?
 - [x] Drugą zasadę termodynamiki
@@ -1369,44 +1369,44 @@
 > Wyjaśnienie: Sortowanie mogłoby pozornie zmniejszać entropię gazu i wytwarzać różnicę temperatur; pełny cykl wymaga uwzględnienia fizyki demona i informacji. Nie zmienia ładunku, nie dotyczy grawitacji ani obsadzania stanów fermionowych. [Źródło](https://plato.stanford.edu/entries/information-entropy/).
 
 ### Co ilustruje eksperyment myślowy z kotem Schrödingera?
-- [ ] Wpływ ziemskiej grawitacji na masę kota
-- [ ] Powstawanie pierwiastków w gwiazdach
+- [ ] Problem ograniczenia dokładności wspólnego pomiaru położenia i pędu
+- [ ] Problem przenikania przez klasycznie niedostępną barierę potencjału
 - [x] Problem zastosowania superpozycji kwantowej do makroskopowych wyników pomiaru
-- [ ] Niemożność propagacji fal elektromagnetycznych w próżni
-> Wyjaśnienie: Eksperyment uwydatnia napięcie między formalizmem superpozycji a określonym makroskopowym wynikiem pomiaru. Nie dotyczy ciężaru, nukleosyntezy ani propagacji światła. [Źródło](https://plato.stanford.edu/entries/qt-issues/).
+- [ ] Problem tworzenia cząstek w wyniku zderzeń o wysokiej energii
+> Wyjaśnienie: Kot Schrödingera uwydatnia napięcie między formalizmem superpozycji a określonym makroskopowym wynikiem pomiaru. Pozostałe opcje dotyczą odpowiednio zasady nieoznaczoności, tunelowania i fizyki zderzeń cząstek. [Źródło](https://plato.stanford.edu/entries/qt-issues/).
 
 ### Jaki problem postawili Einstein, Podolsky i Rosen w argumencie EPR z 1935 roku?
-- [ ] Czy mechanika Newtona wyklucza orbity eliptyczne
-- [ ] Czy termodynamika wymaga ujemnej temperatury wszystkich ciał
-- [ ] Czy prędkość światła zależy od wieku fotonu
+- [ ] Czy kwantowanie pola grawitacyjnego usuwa osobliwości czasoprzestrzeni
+- [ ] Czy termodynamika statystyczna wyjaśnia strzałkę czasu
+- [ ] Czy równania Schrödingera są relatywistycznie niezmiennicze
 - [x] Czy mechanika kwantowa jest kompletnym opisem rzeczywistości przy przyjętych założeniach o lokalności i realności
-> Wyjaśnienie: Argument EPR kwestionował kompletność opisu kwantowego, wychodząc od korelacji i kryterium realności. Nie dotyczył orbit, powszechnie ujemnej temperatury ani wieku fotonów. [Źródło](https://plato.stanford.edu/entries/qt-epr/).
+> Wyjaśnienie: Argument EPR kwestionuje kompletność opisu kwantowego za pomocą korelacji i kryterium realności. Kwantowa grawitacja, strzałka czasu i relatywistyczna postać równań kwantowych są odrębnymi zagadnieniami. [Źródło](https://plato.stanford.edu/entries/qt-epr/).
 
 ### Na czym polega paradoks dziadka w hipotetycznych podróżach w czasie?
-- [ ] Podróżnik nie może odczytać własnego zegara
+- [ ] Podróżnik otrzymuje informację krążącą bez zewnętrznego źródła w pętli przyczynowej
 - [x] Zmiana przeszłości może uniemożliwić samo odbycie podróży, która ją spowodowała
-- [ ] Obserwatorzy nie mogą się nigdy spotkać na tej samej orbicie
-- [ ] Prędkość światła musi wynosić zero w przeszłości
-> Wyjaśnienie: W jednej zmienialnej historii powstaje sprzeczność: podróżnik usuwa warunek własnego istnienia lub podróży. Nie wynika z tego nieczytelność zegara, zakaz spotkań ani zerowa prędkość światła. [Źródło](https://plato.stanford.edu/entries/time-travel-phys/).
+- [ ] Podróżnik starzeje się wolniej podczas lotu relatywistycznego bez powrotu w przeszłość
+- [ ] Dwaj obserwatorzy przypisują różną jednoczesność odległym zdarzeniom
+> Wyjaśnienie: Paradoks dziadka dotyczy sprzeczności między zmianą przeszłości a warunkami umożliwiającymi tę zmianę. Pętla informacji jest innym problemem podróży w czasie, wolniejsze starzenie odpowiada dylatacji czasu, a różna jednoczesność wynika ze szczególnej teorii względności. [Źródło](https://plato.stanford.edu/entries/time-travel-phys/).
 
 ### Podróżnik otrzymuje plan wehikułu od swojej przyszłej wersji, buduje go, a potem przekazuje ten sam plan sobie w przeszłości. Na czym polega paradoks bootstrap?
-- [ ] Plan jest niszczony przed każdym jego odczytaniem
-- [ ] Plan wymaga dwóch odrębnych i sprzecznych pomiarów temperatury
+- [ ] Plan zmienia przeszłość tak, że jego przekazanie nigdy nie dochodzi do skutku
+- [ ] Podróżnik otrzymuje plan wyłącznie dzięki dylatacji czasu w czasie lotu
 - [x] Plan krąży w pętli przyczynowej bez niezależnie wskazanego autora
-- [ ] Plan dowodzi, że każda podróż w przeszłość jest logicznie niemożliwa
-> Wyjaśnienie: Informacja ma przyczynę w poprzednim ogniwie pętli, lecz brak zewnętrznego początku. Plan nie zostaje zniszczony, nie dotyczy temperatury, a sama pętla nie ustanawia sprzeczności logicznej wszystkich modeli. [Źródło](https://plato.stanford.edu/entries/causation-backwards/).
+- [ ] Plan musi powstać dwukrotnie niezależnie od siebie w dwóch różnych galaktykach
+> Wyjaśnienie: Informacja ma przyczynę w poprzednim ogniwie pętli, lecz brak zewnętrznego początku. Druga opcja opisuje niespójność typu paradoksu dziadka, dylatacja czasu nie zapewnia przekazu do własnej przeszłości, a niezależne powstanie planu nie jest warunkiem tej pętli. [Źródło](https://plato.stanford.edu/entries/causation-backwards/).
 
 ### Na czym polega kwantowy efekt Zenona w odpowiednio przygotowanym układzie?
-- [ ] Każdy pomiar dowolnego układu zawsze przyspiesza jego rozpad
+- [ ] Częste pomiary zawsze zwiększają szybkość przejścia ze stanu początkowego
 - [x] Częste pomiary mogą hamować ewolucję stanu kwantowego
-- [ ] Obserwacja powoduje cofanie czasu całego Wszechświata
-- [ ] Częste pomiary usuwają wszelkie oddziaływania grawitacyjne
-> Wyjaśnienie: W określonych warunkach częsty pomiar hamuje przejścia ze stanu początkowego. Przyspieszenie może zachodzić w innych warunkach, lecz nie jest uniwersalne; nie cofa to czasu ani nie usuwa grawitacji. [Źródło](https://www.azpm.org/shows/pbs-space-time/episodes/zenos-paradox-quantum-zeno-effect-53hku2).
+- [ ] Częste pomiary pozwalają dokładnie określić jednocześnie położenie i pęd
+- [ ] Częste pomiary znoszą zasadę superpozycji we wszystkich innych układach
+> Wyjaśnienie: W odpowiednich warunkach częsty pomiar hamuje przejścia ze stanu początkowego. W innych warunkach możliwy jest efekt anty-Zenona, lecz przyspieszenie nie jest uniwersalne. Nie znosi to zasady nieoznaczoności ani superpozycji w innych układach. [Źródło](https://www.azpm.org/shows/pbs-space-time/episodes/zenos-paradox-quantum-zeno-effect-53hku2).
 
 ### Co wskazują eksperymentalne naruszenia nierówności Bella przy standardowych założeniach testu?
 - [x] Nie można odtworzyć wszystkich korelacji kwantowych za pomocą lokalnych modeli spełniających te założenia
-- [ ] Można dowolnie przesyłać wiadomości szybciej od światła
-- [ ] Każdy pomiar kwantowy ma wcześniej znany wynik
-- [ ] Grawitacja w ogóle nie istnieje w skali mikroskopowej
-> Wyjaśnienie: Naruszenie ogranicza klasy lokalnych modeli przy przyjętych założeniach. Nie pozwala sterować losowymi wynikami w celu nadświetlnej komunikacji, nie gwarantuje z góry znanych wyników i nie rozstrzyga istnienia grawitacji. [Źródło](https://plato.stanford.edu/entries/bell-theorem/).
+- [ ] Wszystkie modele nielokalne są wykluczone niezależnie od pozostałych założeń
+- [ ] Splątanie pozwala sterować wynikiem odległego pomiaru i wysyłać nadświetlne wiadomości
+- [ ] Wyniki są zgodne z każdą lokalną teorią zmiennych ukrytych
+> Wyjaśnienie: Naruszenie ogranicza lokalne modele przy założeniach testu. Nie wyklucza wszystkich nielokalnych teorii, nie umożliwia kontrolowanej komunikacji nadświetlnej i nie jest zgodne z każdą lokalną teorią zmiennych ukrytych. [Źródło](https://plato.stanford.edu/entries/bell-theorem/).
 
