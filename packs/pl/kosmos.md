@@ -918,7 +918,7 @@
 - [ ] Stabilizują orbitę planety silnikami planetarnymi
 > Wyjaśnienie: Trisolarianie potrafią odwadniać organizmy i przetrwać niekorzystne warunki do czasu ponownego nawodnienia. Nie muszą za każdym razem opuszczać planety, nie chronią się wewnątrz gwiazdy ani nie stabilizują w ten sposób orbity. [Źródło](https://glli-us.org/2021/04/06/speculative-fiction-in-translation-the-three-body-trilogy/).
 
-### Z której gwiazdy pochodzi sygnał radiowy w powieści „Kontakt” Carla Sagana?
+### Z kierunku której gwiazdy odebrano sygnał radiowy w powieści „Kontakt” Carla Sagana?
 - [ ] Syriusz
 - [ ] Betelgeza
 - [ ] Proxima Centauri
@@ -1242,12 +1242,12 @@
 - [ ] Wynik zależy wyłącznie od kierunku lotu
 > Wyjaśnienie: W standardowym modelu bez uwzględniania grawitacji podróżnik ma krótszy czas własny wzdłuż swojej drogi czasoprzestrzennej. Zmiana układu ruchu podczas zawracania łamie symetrię sytuacji, dlatego wiek nie jest równy, a sam kierunek lotu nie jest rozstrzygający.
 
-### Długa drabina przelatuje przez krótszą stodołę z prędkością wystarczającą, by wskutek relatywistycznego skrócenia mieściła się w niej w układzie stodoły. Dlaczego w układzie drabiny nie mieści się ona między równocześnie zamkniętymi drzwiami?
-- [ ] Ponieważ drabina w swoim układzie również ulega skróceniu
-- [ ] Ponieważ czas własny drzwi jest taki sam w obu układach
-- [x] Ponieważ jednoczesność zdarzeń zależy od układu odniesienia
-- [ ] Ponieważ skrócenie długości występuje także w kierunku poprzecznym do ruchu
-> Wyjaśnienie: W układzie stodoły zamknięcia drzwi mogą być jednoczesne, w układzie drabiny nie. Drabina ma w swoim układzie długość własną, czas własny nie ustanawia absolutnej jednoczesności odległych drzwi, a skrócenie dotyczy kierunku ruchu.
+### Drabina porusza się w prawo przez stodołę. W układzie stodoły drzwi wejściowe (po lewej) i wyjściowe (po prawej) zamykają się jednocześnie. Które zamknięcie następuje wcześniej w układzie drabiny?
+- [ ] Zamknięcie drzwi wejściowych
+- [ ] Oba zamknięcia pozostają jednoczesne
+- [x] Zamknięcie drzwi wyjściowych
+- [ ] Kolejności nie da się ustalić bez znajomości masy drabiny
+> Wyjaśnienie: Dla zdarzeń jednoczesnych w układzie stodoły transformacja Lorentza daje $\Delta t'=\gamma(\Delta t-v\Delta x/c^2)$. Przy $\Delta t=0$, $v>0$ i dodatnim $\Delta x$ od drzwi wejściowych do wyjściowych otrzymujemy $\Delta t'<0$: drzwi wyjściowe zamykają się wcześniej. Kolejność nie jest odwrotna ani jednoczesna i nie zależy od masy drabiny.
 
 ### Dwa statki połączone napiętą nicią przyspieszają identycznie w układzie Ziemi, zachowując stałą odległość w tym układzie. Co stanie się z nicią?
 - [ ] Skróci się bez wzrostu naprężenia
