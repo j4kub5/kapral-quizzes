@@ -390,7 +390,7 @@
 > Wyjaśnienie: Rzadka egzosfera nie wyrównuje temperatur, a długi dzień i noc potęgują różnice. Obrót trwa wiele dni; Wenus nie zasłania stale Słońca, a Merkury nie ma oceanu. [Źródło](https://science.nasa.gov/mercury/facts/).
 
 ### Co tworzy górne widoczne warstwy chmur Wenus?
-- [ ] Kryształy ciekłego metanu
+- [ ] Kryształy metanu
 - [x] Krople kwasu siarkowego
 - [ ] Krople ciekłego żelaza
 - [ ] Kryształy soli kuchennej
@@ -436,14 +436,14 @@
 - [ ] Bezpośrednio ku Słońcu
 - [x] W przybliżeniu od Słońca
 - [ ] Zawsze ku najbliższej planecie
-> Wyjaśnienie: Wiatr słoneczny oddziałuje z jonami i kształtuje warkocz skierowany od Słońca. Nie jest on zwykłym śladem orbitalnym, nie kieruje się ku Słońcu ani przypadkowej planecie. [Źródło](https://solarsystem.nasa.gov/asteroids-comets-and-meteors/comets/in-depth.amp).
+> Wyjaśnienie: Wiatr słoneczny oddziałuje z jonami i kształtuje warkocz skierowany od Słońca. Nie jest on zwykłym śladem orbitalnym, nie kieruje się ku Słońcu ani przypadkowej planecie. [Źródło](https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets).
 
 ### Dlaczego jądro komety może wytworzyć komę w pobliżu Słońca?
 - [ ] Grawitacja Słońca zamienia skały bezpośrednio w plazmę
 - [x] Lody sublimują i uwalniają gaz oraz pył
 - [ ] Jądro zaczyna prowadzić fuzję termojądrową
 - [ ] Kometa przechwytuje całą atmosferę najbliższej planety
-> Wyjaśnienie: Ogrzewanie powoduje sublimację lotnych substancji i unoszenie pyłu. Grawitacja sama nie zamienia skał w plazmę, jądro nie jest gwiazdą, a przechwytywanie atmosfery nie jest mechanizmem komy. [Źródło](https://solarsystem.nasa.gov/asteroids-comets-and-meteors/comets/in-depth.amp).
+> Wyjaśnienie: Ogrzewanie powoduje sublimację lotnych substancji i unoszenie pyłu. Grawitacja sama nie zamienia skał w plazmę, jądro nie jest gwiazdą, a przechwytywanie atmosfery nie jest mechanizmem komy. [Źródło](https://openstax.org/books/astronomy-2e/pages/13-3-the-long-haired-comets).
 
 ### Z czego składa się wiatr słoneczny?
 - [x] Głównie z naładowanych cząstek plazmy
@@ -725,7 +725,7 @@
 - [x] Apollo 17
 - [ ] Apollo 16
 - [ ] Apollo 11
-> Wyjaśnienie: Apollo 17 zakończył program załogowych lądowań w 1972 roku. Apollo 11 był pierwszym lądowaniem, a Apollo 15 i 16 odbyły się wcześniej. [Źródło](https://www.nasa.gov/specials/timeline/index.html).
+> Wyjaśnienie: Apollo 17 zakończył program załogowych lądowań w 1972 roku. Apollo 11 był pierwszym lądowaniem, a Apollo 15 i 16 odbyły się wcześniej. [Źródło](https://www.nasa.gov/mission/apollo-17/).
 
 ### Która sonda po raz pierwszy przeleciała przez koronę Słońca w 2021 roku?
 - [x] Parker Solar Probe
@@ -783,12 +783,12 @@
 - [ ] Azot przywieziony z Ziemi
 > Wyjaśnienie: MOXIE wytwarzał tlen z atmosferycznego CO₂ metodą elektrolizy wysokotemperaturowej. Nie wydobywał metanu ani lodu i nie korzystał z przywiezionego azotu jako surowca. [Źródło](https://techport.nasa.gov/projects/33080).
 
-### Jak można ograniczyć ekspozycję załogi na cząstki podczas silnego słonecznego zdarzenia radiacyjnego?
-- [ ] Otworzyć śluzę i odprowadzić promieniowanie na zewnątrz
-- [ ] Zwiększyć oświetlenie kabiny, aby zneutralizować cząstki
-- [ ] Wyłączyć komputer, co zatrzyma wszystkie cząstki
-- [x] Przenieść się do osłoniętego obszaru otoczonego zapasami i materiałami
-> Wyjaśnienie: Materia wokół załogi może pochłaniać lub rozpraszać część cząstek. Otwarcie śluzy nie zatrzymuje promieniowania, światło kabinowe go nie neutralizuje, a wyłączenie komputera nie chroni biologicznie. [Źródło](https://science.nasa.gov/science-research/heliophysics/how-nasa-will-protect-astronauts-from-space-radiation-at-the-moon/).
+### Dlaczego zapasy wody na statku mogą pełnić także funkcję osłony przed słonecznymi cząstkami energetycznymi?
+- [ ] Woda całkowicie odbija każdy rodzaj promieniowania
+- [x] Wodór zawarty w wodzie pomaga osłabiać strumień energetycznych cząstek
+- [ ] Woda odwraca kierunek pola magnetycznego Słońca
+- [ ] Woda działa wyłącznie jako izolator termiczny
+> Wyjaśnienie: Materia bogata w wodór może skutecznie osłabiać część promieniowania cząstkowego; odpowiednio rozmieszczone zapasy zwiększają osłonę. Nie eliminuje ona wszystkich rodzajów promieniowania, nie odwraca pola Słońca i jej funkcja nie ogranicza się do izolacji cieplnej. [Źródło](https://science.nasa.gov/science-research/heliophysics/how-nasa-will-protect-astronauts-from-space-radiation-at-the-moon/).
 
 ### Co oznacza ISRU w koncepcjach długotrwałej eksploracji kosmosu?
 - [ ] Stały transport wszystkich surowców z Ziemi
@@ -816,7 +816,7 @@
 - [x] Pierwszy wykorzystuje energię elektryczną do napędu, drugi bezpośrednio ogrzewa materiał pędny
 - [ ] Pierwszy działa tylko w atmosferze, drugi tylko pod wodą
 - [ ] Oba wymagają spalania paliwa w tlenie atmosferycznym
-> Wyjaśnienie: Napęd elektryczny zasilany reaktorem przekazuje energię układowi elektrycznemu, a termiczny ogrzewa materiał pędny reaktorem. Oba potrzebują energii, są projektowane do lotów kosmicznych i nie wymagają atmosferycznego tlenu. [Źródło](https://www.nasa.gov/space-travel-technology/).
+> Wyjaśnienie: Napęd elektryczny zasilany reaktorem przekazuje energię układowi elektrycznemu, a termiczny ogrzewa materiał pędny reaktorem. Oba potrzebują energii, są projektowane do lotów kosmicznych i nie wymagają atmosferycznego tlenu. [Źródło](https://www.nasa.gov/solar-system/nuclear-propulsion-could-help-get-humans-to-mars-faster/).
 
 ### Co wykazały obserwacje cefeidy w Andromedzie dokonane przez Edwina Hubble’a w latach 20. XX wieku?
 - [ ] Andromeda jest księżycem Układu Słonecznego
@@ -1042,7 +1042,7 @@
 - [ ] Księżyc rozpada się na siedem części
 - [ ] Ocean na odległej planecie bada ludzkie wspomnienia
 - [ ] Ziemia zostaje przejęta przez roboty górnicze
-> Wyjaśnienie: Astrophage zagraża dopływowi energii ze Słońca. Rozpad Księżyca otwiera Seveneves, badanie wspomnień należy do Solaris, a roboty górnicze nie są głównym zagrożeniem tej powieści. [Źródło](https://global.penguinrandomhouse.com/announcements/project-hail-mary-by-andy-weir-takes-some-big-swings/).
+> Wyjaśnienie: Astrophage zagraża dopływowi energii ze Słońca. Rozpad Księżyca otwiera Seveneves, badanie wspomnień należy do Solaris, a roboty górnicze nie są głównym zagrożeniem tej powieści. [Źródło](https://lithub.com/andy-weir-on-the-problem-of-interstellar-travel/).
 
 ### Jakie zdarzenie rozpoczyna powieść „Seveneves” Neala Stephensona?
 - [ ] Odkrycie żywego oceanu na egzoplanecie
@@ -1098,7 +1098,7 @@
 - [ ] Odkrycie wirusa na stacji orbitalnej Marsa
 - [ ] Zatrzymanie czasu we wszystkich układach planetarnych
 - [x] Przedwczesne wybudzenie pasażera z hibernacji podczas lotu międzygwiezdnego
-> Wyjaśnienie: Awaria kapsuły hibernacyjnej wybudza pasażera wiele lat przed dotarciem do celu. Rozpad Księżyca, wirus marsjański i zatrzymanie czasu nie są wydarzeniem inicjującym tę fabułę. [Źródło](https://en.wikipedia.org/wiki/Passengers_(2016_film)).
+> Wyjaśnienie: Awaria kapsuły hibernacyjnej wybudza pasażera wiele lat przed dotarciem do celu. Rozpad Księżyca, wirus marsjański i zatrzymanie czasu nie są wydarzeniem inicjującym tę fabułę. [Źródło](https://www.sonypictures.com/movies/passengers).
 
 ### Gdzie ludzie odkrywają zakopany monolit w filmie „2001: Odyseja kosmiczna”?
 - [ ] Na Marsie
@@ -1114,26 +1114,26 @@
 - [ ] Czerwone skażenie
 > Wyjaśnienie: Protomolekuła jest pozaziemską technologią o niezwykłych właściwościach. Mikroskala nie jest jej nazwą, melanż pochodzi z Diuny, a czerwone skażenie nie jest określeniem tej technologii. [Źródło](https://sf-encyclopedia.com/entry/expanse_the).
 
-### Co gracz konstruuje z części i wystrzeliwuje w grze „Kerbal Space Program”?
-- [ ] Wyłącznie pociągi poruszające się po torach
-- [x] Statki kosmiczne podlegające symulowanej fizyce orbitalnej
-- [ ] Wyłącznie samochody wyścigowe
-- [ ] Wyłącznie podwodne pojazdy badawcze
-> Wyjaśnienie: Gra umożliwia budowę i lot statków kosmicznych z symulacją mechaniki orbitalnej. Pozostałe trzy rodzaje pojazdów nie stanowią jej głównej mechaniki. [Źródło](https://store.steampowered.com/app/220200/Kerbal_Space_Program/).
+### Który element fizycznej symulacji jest charakterystyczny dla „Kerbal Space Program”?
+- [ ] Ruch statków po z góry ustalonych trasach między gwiazdami
+- [ ] Automatyczna stabilizacja każdej rakiety niezależnie od projektu
+- [x] Lot statku zależny od aerodynamiki i mechaniki orbitalnej
+- [ ] Sterowanie statkiem tylko w trybie dwuwymiarowym
+> Wyjaśnienie: Gra pozwala projektować rakiety i symuluje ich aerodynamikę oraz orbity. Trasy nie są z góry ustalone, stabilność zależy od konstrukcji i sterowania, a lot jest trójwymiarowy. [Źródło](https://store.steampowered.com/app/220200/Kerbal_Space_Program/).
 
-### Jakie zadanie wykonuje gracz w „FTL: Faster Than Light”?
-- [x] Zarządza statkiem, załogą i jego podsystemami podczas niebezpiecznej podróży
-- [ ] Kieruje wyłącznie odkrywką węgla na Ziemi
-- [ ] Buduje jeden nieruchomy teleskop
-- [ ] Steruje jedną planetą bez możliwości lotu
-> Wyjaśnienie: FTL polega na zarządzaniu załogą i statkiem w podróży przez galaktykę. Nie jest symulatorem kopalni, budowy pojedynczego teleskopu ani zarządzania nieruchomą planetą. [Źródło](https://subsetgames.com/ftl.html).
+### Co jest istotnym elementem zarządzania statkiem w „FTL: Faster Than Light”?
+- [ ] Wyłącznie wybór orbit planet zgodnie z prawami Keplera
+- [x] Rozdzielanie ograniczonej mocy między podsystemy, takie jak silniki, osłony i uzbrojenie
+- [ ] Ręczne prowadzenie całej floty z widoku pierwszoosobowego
+- [ ] Budowa sieci kolonii na powierzchniach planet
+> Wyjaśnienie: Gracz rozdziela dostępną energię między systemy statku, dostosowując ją do zagrożeń. Gra nie ogranicza się do mechaniki orbit, nie polega na ręcznym pilotowaniu floty ani zarządzaniu koloniami. [Źródło](https://subsetgames.com/ftl.html).
 
 ### Jak powstają liczne światy w grze „No Man’s Sky”?
-- [ ] Wyłącznie przez ręczne kopiowanie mapy Ziemi
-- [ ] Przez transmisję aktualnych zdjęć z rzeczywistych teleskopów
-- [ ] Przez losowanie tylko spośród czterech identycznych planet
-- [x] Przez generowanie proceduralne
-> Wyjaśnienie: Gra generuje zróżnicowane światy algorytmicznie. Nie kopiuje wyłącznie Ziemi, nie odtwarza na żywo zdjęć astronomicznych i oferuje znacznie więcej niż cztery planety. [Źródło](https://www.nomanssky.com/about/).
+- [x] Są generowane proceduralnie
+- [ ] Są wyłącznie ręcznie projektowanymi, niepowtarzalnymi mapami
+- [ ] Są rekonstrukcjami rzeczywistych egzoplanet na podstawie obserwacji
+- [ ] Są tworzone wyłącznie przez graczy w edytorze planet
+> Wyjaśnienie: Planety i ekosystemy są generowane algorytmicznie; autorzy nie projektują ręcznie każdej mapy. Nie są rekonstrukcjami rzeczywistych egzoplanet i nie wymagają tworzenia każdej planety przez graczy. [Źródło](https://www.nomanssky.com/about/).
 
 ### Jakie niezwykłe zjawisko stanowi podstawę eksploracji w „Outer Wilds”?
 - [ ] Nieskończone oddalanie się gracza od jednego księżyca
@@ -1142,12 +1142,12 @@
 - [ ] Przejmowanie sterowania wyłącznie przez inne osoby
 > Wyjaśnienie: Gra opiera się na cyklicznie resetującym się układzie. Nie chodzi o nieskończony lot, przemianę każdej gwiazdy ani przejęcie sterowania przez innych graczy. [Źródło](https://www.mobiusdigitalgames.com/outer-wilds.html).
 
-### Jaką skalę rozgrywki reprezentuje przede wszystkim „Stellaris”?
-- [x] Rozwój cywilizacji międzygwiezdnej i zarządzanie jej imperium
-- [ ] Sterowanie jedną kapsułą na orbicie Ziemi
-- [ ] Naprawę wyłącznie pojedynczego łazika
-- [ ] Konstrukcję stacji meteorologicznej na Ziemi
-> Wyjaśnienie: Stellaris to strategia galaktyczna z eksploracją, dyplomacją i rozwojem imperium. Pozostałe odpowiedzi opisują dużo węższe zadania, które nie stanowią rdzenia gry. [Źródło](https://www.paradoxinteractive.com/games/stellaris/about).
+### Jaką funkcję pełnią statki naukowe w „Stellaris”?
+- [ ] Przewożą wyłącznie zasoby pomiędzy koloniami
+- [ ] Służą wyłącznie jako transportowce wojsk lądowych
+- [x] Badają układy gwiezdne i anomalie
+- [ ] Zastępują wszystkie jednostki budowlane przy wznoszeniu stacji
+> Wyjaśnienie: Statki naukowe prowadzą rozpoznanie układów i badają anomalie. Transport zasobów i wojsk nie jest ich zasadniczą funkcją; stacje budują osobne statki konstrukcyjne. [Źródło](https://www.paradoxinteractive.com/games/stellaris/about).
 
 ### Którą galaktykę odwzorowuje w skali 1:1 gra „Elite Dangerous”?
 - [ ] Andromedę
@@ -1156,12 +1156,12 @@
 - [x] Drogę Mleczną
 > Wyjaśnienie: Twórcy odtworzyli Drogę Mleczną w galaktycznej skali. Andromeda, Galaktyka Trójkąta i Wielki Obłok Magellana są innymi galaktykami i nie stanowią głównego odwzorowanego świata gry. [Źródło](https://store.steampowered.com/app/359320/Elite_Dangerous/).
 
-### Kto jest bohaterem oryginalnej trylogii „Mass Effect”, której fabuła dotyczy zagrożenia dla cywilizacji galaktycznych?
-- [ ] Gordon Freeman
-- [x] Komandor Shepard
-- [ ] Samus Aran
-- [ ] Jim Raynor
-> Wyjaśnienie: Gracz kieruje komandorem Shepardem. Freeman jest bohaterem Half-Life, Aran serii Metroid, a Raynor występuje w StarCraft. [Źródło](https://news.ea.com/press-releases/press-releases-details/2021/Save-the-Galaxy-in-the-Epic-Saga-of-Commander-Shepard-With-Mass-Effect-Legendary-Edition-Today/).
+### Jak nazywa się cyklicznie powracająca rasa maszyn zagrażająca organicznym cywilizacjom w oryginalnej trylogii „Mass Effect”?
+- [ ] Gethowie
+- [x] Żniwiarze
+- [ ] Protheanie
+- [ ] Kroganie
+> Wyjaśnienie: Żniwiarze (Reapers) okresowo niszczą rozwinięte cywilizacje organiczne. Gethowie to inna rasa syntetyczna, Protheanie byli wcześniejszą cywilizacją, a Kroganie są gatunkiem organicznym. [Źródło](https://www.ea.com/games/mass-effect/mass-effect-legendary-edition).
 
 ## Fizyka i paradoksy
 
@@ -1333,26 +1333,26 @@
 - [ ] Każdy teleskop automatycznie tworzy dodatkowe galaktyki
 > Wyjaśnienie: Grawitacyjne soczewkowanie umożliwia powstawanie kilku obrazów tego samego źródła. Nie powiela obiektu, nie wymaga odbijającej powierzchni próżni ani artefaktu teleskopu. [Źródło](https://science.nasa.gov/mission/hubble/science/science-themes/).
 
-### Dlaczego wiązka światła zmienia kierunek w pobliżu masywnego ciała, chociaż fotony nie mają masy spoczynkowej?
-- [ ] Fotony nabywają trwałą masę spoczynkową
-- [ ] Światło jest przyciągane wyłącznie przez pole magnetyczne
-- [ ] Grawitacja działa jedynie po odbiciu światła od materii
-- [x] Światło porusza się po geodezyjnych zakrzywionej czasoprzestrzeni
-> Wyjaśnienie: W ogólnej teorii względności światło podąża po geodezyjnych zerowych. Nie uzyskuje masy spoczynkowej, zakrzywienie nie wymaga pola magnetycznego ani odbicia. [Źródło](https://openstax.org/books/university-physics-volume-1/pages/13-7-einsteins-theory-of-gravity).
+### Dlaczego w idealnej próżni nie usłyszymy eksplozji odległego statku bez pośrednictwa urządzeń radiowych?
+- [x] Fale dźwiękowe potrzebują ośrodka materialnego
+- [ ] Fale dźwiękowe mogą rozchodzić się jedynie w wodzie
+- [ ] Światło eksplozji pochłania wszystkie fale dźwiękowe
+- [ ] Próżnia zatrzymuje zarówno dźwięk, jak i fale radiowe
+> Wyjaśnienie: Dźwięk jest falą mechaniczną i wymaga materii. Rozchodzi się także w gazach i ciałach stałych; światło go nie pochłania, a fale radiowe mogą propagować w próżni. [Źródło](https://openstax.org/books/physics/pages/13-1-types-of-waves).
 
-### Co oznacza przesunięcie linii widmowych gwiazdy ku krótszym falom, jeśli wynika wyłącznie z jej ruchu wzdłuż linii widzenia?
-- [ ] Gwiazda oddala się od obserwatora
-- [ ] Gwiazda nie ma składowej prędkości radialnej
-- [x] Gwiazda zbliża się do obserwatora
-- [ ] Gwiazda przestała emitować światło
-> Wyjaśnienie: Efekt Dopplera powoduje przesunięcie ku błękitowi dla źródła zbliżającego się. Oddalanie daje przesunięcie ku czerwieni, brak ruchu radialnego nie daje takiego efektu, a linie są nadal obserwowane. [Źródło](https://openstax.org/books/astronomy-2e/pages/17-4-using-spectra-to-measure-stellar-radius-composition-and-motion).
+### Czym jest tunelowanie kwantowe?
+- [x] Przejściem cząstki przez barierę potencjału nawet przy energii niższej od jej wysokości
+- [ ] Przyspieszeniem cząstki ponad prędkość światła przez pole grawitacyjne
+- [ ] Przejściem cząstki przez barierę wyłącznie po dostarczeniu energii ponad jej wysokość
+- [ ] Zmianą masy spoczynkowej cząstki na skutek obserwacji
+> Wyjaśnienie: W mechanice kwantowej funkcja falowa może dawać niezerowe prawdopodobieństwo przejścia przez klasycznie niedostępną barierę. Nie oznacza ruchu nadświetlnego, nie wymaga pokonania bariery klasycznie ani zmiany masy podczas pomiaru. [Źródło](https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers).
 
-### Dlaczego światło może wywierać siłę na idealnie odbijający żagiel mimo zerowej masy spoczynkowej fotonów?
-- [ ] Fotony muszą zmieniać się w atomy żagla
-- [x] Fotony mają pęd, który zmienia się podczas odbicia
-- [ ] Światło działa tylko przez nagrzewanie i parowanie żagla
-- [ ] Żagiel jest odpychany wyłącznie przez wiatr cząstek plazmy
-> Wyjaśnienie: Foton przenosi pęd i podczas odbicia przekazuje go żaglowi. Nie musi stawać się atomem; idealne odbicie nie wymaga nagrzewania, a wiatr słoneczny to odrębny mechanizm. [Źródło](https://www.nasa.gov/smallspacecraft/what-is-acs3/).
+### W którym punkcie eliptycznej orbity planety wokół Słońca jej prędkość orbitalna jest największa?
+- [ ] W aphelium
+- [ ] W punkcie, w którym odległość od Słońca jest średnia
+- [x] W peryhelium
+- [ ] We wszystkich punktach jest jednakowa
+> Wyjaśnienie: W peryhelium planeta jest najbliżej Słońca i porusza się najszybciej, zgodnie z drugim prawem Keplera. W aphelium jest najwolniejsza, na pośredniej odległości ma pośrednią prędkość, a stała prędkość byłaby właściwa idealnej orbicie kołowej. [Źródło](https://openstax.org/books/astronomy-2e/pages/3-4-orbits-in-the-solar-system).
 
 ### Na czym polega paradoks Fermiego?
 - [x] Na napięciu między oczekiwaniem istnienia innych cywilizacji a brakiem potwierdzonego kontaktu lub obserwacji
