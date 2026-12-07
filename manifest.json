@@ -4,6 +4,27 @@
   "author": "j4kub5",
   "packs": [
     {
+      "path": "packs/pl/fallback-general.md",
+      "language": "pl",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "path": "packs/en/fallback-general.md",
+      "language": "en",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "path": "packs/es/fallback-general.md",
+      "language": "es",
+      "tags": [
+        "general"
+      ]
+    },
+    {
       "path": "packs/pl/kosmos.md",
       "language": "pl",
       "tags": [

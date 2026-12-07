@@ -15,3 +15,7 @@ Format: H1 pack title, H2 category, H3 question, two to twenty task-list answers
 No new content license is granted by this migration; existing rights remain unchanged.
 
 Teaching-specific quizzes are maintained separately in [dydaktyka](https://github.com/j4kub5/dydaktyka), with its own root Kapral manifest.
+
+## Reference quizzes
+
+The three `packs/{pl,en,es}/fallback-general.md` packs contain the same 20 general-knowledge questions in Polish, English and Spanish, including the integral, existential quantifier and Euler identity for MathJax regression checks. They are byte-identical to the application's bundled emergency packs and share their paths so that pack IDs, favorites and question history remain stable when switching between the official library and the emergency fallback. Keep these reference copies synchronized with the application; do not use them to replace the rest of the official library.
