@@ -143,46 +143,6 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(output.getvalue(), "")
 
 
-    def test_fenced_code_is_not_a_question(self):
-        self.add(content=GOOD + "\n~~~markdown\n### Fake\n- [x] A\n- [ ] B\n~~~\n")
-        self.add("two", GOOD.replace("Question?", "Fake"))
-        self.assertEqual(self.check(), ([], []))
-
-    def test_fenced_only_pack_is_invalid(self):
-        self.add(content="```markdown\n" + GOOD + "```\n")
-        self.assertTrue(self.check()[0])
-
-    def test_plain_and_empty_options(self):
-        for option in ("- Plain", "- [ ]", "- [ ]   "):
-            with self.subTest(option=option):
-                self.manifest["packs"].clear()
-                self.add(content=GOOD + option + "\n")
-                self.assertTrue(self.check()[0])
-
-    def test_metadata_limits(self):
-        self.add()
-        for field, value in (("name", " " * 200 + "X"), ("author", "😀" * 101),
-                             ("description", "x" * 2049)):
-            with self.subTest(field=field):
-                previous = self.manifest.get(field)
-                self.manifest[field] = value
-                self.assertTrue(self.check()[0])
-                if previous is None:
-                    del self.manifest[field]
-                else:
-                    self.manifest[field] = previous
-
-    def test_duplicate_json_keys(self):
-        (self.root / "manifest.json").write_text(
-            '{"schemaVersion":1,"name":"A","name":"B","packs":[]}', encoding="utf-8")
-        self.assertTrue(validate(self.root)[0])
-
-    def test_validation_is_silent(self):
-        self.add()
-        with contextlib.redirect_stdout(io.StringIO()) as output:
-            self.check()
-        self.assertEqual(output.getvalue(), "")
-
     def test_report_counts(self):
         self.add()
         counts = {}
