@@ -11,6 +11,53 @@
       ]
     },
     {
+      "path": "packs/pl/kosmos.md",
+      "language": "pl",
+      "tags": [
+        "space",
+        "science-fiction",
+        "science"
+      ]
+    },
+    {
+      "path": "packs/pl/kliztopad-26.md",
+      "language": "pl",
+      "tags": [
+        "general"
+      ]
+    },
+    {
+      "path": "packs/pl/konstytucje-swiata.md",
+      "language": "pl",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "path": "packs/pl/bron-jadrowa.md",
+      "language": "pl",
+      "tags": [
+        "history",
+        "science",
+        "technology"
+      ]
+    },
+    {
+      "path": "packs/pl/uklad-okresowy-izomery.md",
+      "language": "pl",
+      "tags": [
+        "chemistry",
+        "science"
+      ]
+    },
+    {
+      "path": "packs/pl/wiedza-ogolna.md",
+      "language": "pl",
+      "tags": [
+        "general"
+      ]
+    },
+    {
       "path": "packs/pl/fallback-general.md",
       "language": "pl",
       "tags": [
@@ -29,50 +76,6 @@
       "language": "es",
       "tags": [
         "general"
-      ]
-    },
-    {
-      "path": "packs/pl/kosmos.md",
-      "language": "pl",
-      "tags": [
-        "space",
-        "science-fiction"
-      ]
-    },
-    {
-      "path": "packs/pl/kliztopad-26.md",
-      "language": "pl",
-      "tags": [
-        "general"
-      ]
-    },
-    {
-      "path": "packs/pl/wiedza-ogolna.md",
-      "language": "pl",
-      "tags": [
-        "general"
-      ]
-    },
-    {
-      "path": "packs/pl/konstytucje-swiata.md",
-      "language": "pl",
-      "tags": [
-        "law"
-      ]
-    },
-    {
-      "path": "packs/pl/bron-jadrowa.md",
-      "language": "pl",
-      "tags": [
-        "history",
-        "science"
-      ]
-    },
-    {
-      "path": "packs/pl/uklad-okresowy-izomery.md",
-      "language": "pl",
-      "tags": [
-        "chemistry"
       ]
     }
   ]
