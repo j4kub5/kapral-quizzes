@@ -4,6 +4,13 @@
   "author": "j4kub5",
   "packs": [
     {
+      "path": "packs/pl/prl.md",
+      "language": "pl",
+      "tags": [
+        "history"
+      ]
+    },
+    {
       "path": "packs/pl/fallback-general.md",
       "language": "pl",
       "tags": [
