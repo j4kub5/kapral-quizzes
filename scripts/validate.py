@@ -187,11 +187,11 @@ def check_pack(path, text, global_questions, errors, warnings):
     return count
 
 
-def validate(root=ROOT, *, summary=None):
+def validate(root=ROOT, *, counts=None):
     root = Path(root)
     errors, warnings = [], []
     global_questions = {}
-    questions = 0
+    pack_counts = {}
 
     def error(path, line, message):
         errors.append(f"{path}:{line}: {message}")
@@ -211,7 +211,7 @@ def validate(root=ROOT, *, summary=None):
             total_bytes += len(data)
             if not 0 < len(data) <= 512 * 1024:
                 error(path, 1, "invalid pack size")
-            questions += check_pack(path, data.decode("utf-8-sig"), global_questions, errors, warnings)
+            pack_counts[path] = check_pack(path, data.decode("utf-8-sig"), global_questions, errors, warnings)
         except (OSError, UnicodeError, RuntimeError) as exc:
             error(path, 1, str(exc))
     if total_bytes > 10 * 1024 * 1024:
@@ -221,18 +221,20 @@ def validate(root=ROOT, *, summary=None):
         error(path, 1, "not indexed in manifest")
     for path in sorted(seen - actual):
         error(path, 1, "indexed file missing")
-    if summary is not None:
-        summary.update(packs=len(paths), questions=questions)
+    if counts is not None:
+        counts.update(pack_counts)
     return errors, warnings
 
 
 if __name__ == "__main__":
-    summary = {}
-    errors, warnings = validate(summary=summary)
+    counts = {}
+    errors, warnings = validate(counts=counts)
+    for path, count in counts.items():
+        print(f"{path}: {count} questions")
     for message in warnings:
         print(f"WARNING: {message}")
     for message in errors:
         print(f"ERROR: {message}")
     if not errors:
-        print(f"Validated {summary['packs']} packs, {summary['questions']} questions")
+        print(f"Validated {len(counts)} packs, {sum(counts.values())} questions")
     raise SystemExit(1 if errors else 0)
