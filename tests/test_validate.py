@@ -95,5 +95,53 @@ class ValidationTests(unittest.TestCase):
     def test_empty_manifest(self):
         self.assertEqual(self.check(), ([], []))
 
+
+    def test_fenced_code_is_not_quiz_content(self):
+        self.add(content=GOOD + "\n```markdown\n### Fake?\n- [x] fake\n```\n".replace("\\`", "`"))
+        self.assertEqual(self.check(), ([], []))
+
+    def test_only_fenced_question_is_invalid(self):
+        self.add(content="# Title\n## Category\n~~~markdown\n### Fake?\n- [x] Yes\n- [ ] No\n~~~\n")
+        self.assertTrue(self.check()[0])
+
+    def test_empty_and_plain_list_options(self):
+        for extra in ("- [ ]\n", "- ordinary option\n", "1. ordinary option\n"):
+            with self.subTest(extra=extra):
+                self.manifest["packs"].clear()
+                self.add(content=GOOD + extra)
+                self.assertTrue(self.check()[0])
+
+    def test_metadata_runtime_limits(self):
+        for field, value in (("name", " " * 200 + "A"), ("author", "😀" * 101),
+                             ("description", "a" * 2049)):
+            with self.subTest(field=field):
+                original = self.manifest.copy()
+                self.manifest[field] = value
+                self.assertTrue(self.check()[0])
+                self.manifest = original
+
+    def test_metadata_boundary(self):
+        self.manifest.update(name="a" * 200, author="😀" * 100, description="a" * 2048)
+        self.assertEqual(self.check(), ([], []))
+
+    def test_duplicate_json_keys(self):
+        for raw in ('{"schemaVersion":1,"name":"X","name":"Y","packs":[]}',
+                    '{"schemaVersion":1,"name":"X","packs":[{"path":"a","path":"b"}]}'):
+            with self.subTest(raw=raw):
+                (self.root / "manifest.json").write_text(raw, encoding="utf-8")
+                self.assertTrue(any("duplicate JSON key" in e for e in validate(self.root)[0]))
+
+    def test_nonfinite_json(self):
+        (self.root / "manifest.json").write_text(
+            '{"schemaVersion":1,"name":"X","packs":[],"extra":NaN}', encoding="utf-8")
+        self.assertTrue(validate(self.root)[0])
+
+    def test_validation_is_silent(self):
+        self.add()
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            self.check()
+        self.assertEqual(output.getvalue(), "")
+
 if __name__ == "__main__":
     unittest.main()
