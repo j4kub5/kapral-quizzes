@@ -95,9 +95,8 @@ class ValidationTests(unittest.TestCase):
     def test_empty_manifest(self):
         self.assertEqual(self.check(), ([], []))
 
-
     def test_fenced_code_is_not_quiz_content(self):
-        self.add(content=GOOD + "\n```markdown\n### Fake?\n- [x] fake\n```\n".replace("\\`", "`"))
+        self.add(content=GOOD + "\n```markdown\n### Fake?\n- [x] fake\n```\n")
         self.assertEqual(self.check(), ([], []))
 
     def test_only_fenced_question_is_invalid(self):
