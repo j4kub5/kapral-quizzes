@@ -4,6 +4,13 @@
   "author": "j4kub5",
   "packs": [
     {
+      "path": "packs/pl/merry-quizzmas-26.md",
+      "language": "pl",
+      "tags": [
+        "general"
+      ]
+    },
+    {
       "path": "packs/pl/prl.md",
       "language": "pl",
       "tags": [
